@@ -4,6 +4,7 @@
 
 Extract the whole ZIP and double-click **OPEN-WINDOWS-FIX.bat** in the top folder as your normal user. Keep the console window open. Choose **Diagnose**, leave **Check my computer** selected and click **Open selected task**. Read the first suggestion in Notepad. No repair runs on startup.
 
+- **Diagnose > Health summary** (Y in RepairKit) gives one first step, additional warnings and unavailable readings. Leave the computer idle while it checks disk status, recent storage retries, free space, two Windows restart markers, device errors, selected services, CPU load and available memory. A normal snapshot cannot rule out a hardware fault. Reports are saved locally under `%LOCALAPPDATA%\WindowsFix` as Health-*.txt.
 - **Diagnose > Battery, storage and cooling** (O) saves a hardware snapshot. Check storage warnings first. Battery capacity compares full capacity with original design. Thermal zones may be unrelated to CPU temperature. No fan controls are changed.
 - **Diagnose > Memory and test history** (P) saves a RAM inventory and the latest available test result. Choose N to exit. To test, save your work, choose Y in the console and follow Windows restart options. Run the tool again after restarting and check the date. Missing results do not mean a pass.
 - **Diagnose > Crash and update history** reviews 14 days of selected Windows events. Use **Open saved reports** to find the local text files. The report distinguishes missing access from zero matches. It cannot establish that an update caused a failure.
