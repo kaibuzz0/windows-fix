@@ -2,6 +2,14 @@
 
 > **Repair first.** Extract the ZIP and open `RepairKit\START-HERE.bat` normally. Start with 06 and 07 for HP hardware and workload checks, then 02 for Windows integrity. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](Upgrade-and-Recovery.md) and [performance guide](HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
 
+## Check the kit and measure changes
+
+Open START-HERE.bat normally. Choose **I (18)** after extracting the ZIP. This checks the 18 menu targets and parses their inline PowerShell commands without executing them. It cannot verify driver support, file authenticity, CMD behavior or repair success. For an error, record the filename and message before making changes.
+
+Choose **H (17)** and type **B** for an initial measurement after five idle minutes. Keep the same power source, apps and workload, make one change, restart, wait the same time and run **H** then **C**. Repeat C to distinguish a persistent change from background activity. The ten samples take at least 30 seconds. Lower idle CPU or disk queues and more available memory may indicate lighter background work. Check the time for a real task as well. BusyProcess is the busiest sampled process, which may include this tool. No fan or temperature readings are inferred.
+
+Open **Win+R** and enter `%LOCALAPPDATA%\WindowsFix\Measurements` for local timestamped reports and Baseline.csv. Rename the CSV to start fresh. Use the same account and regional number format. Only share the summary table if you prefer to keep process names private. Tool 12 is separate and records configuration on external storage for upgrade comparisons.
+
 For bootable Windows 8, 8.1, 10 and 11 desktops with Windows PowerShell. English prompts. The recovery shortcut is for Windows 11 only. Scripts are independent. Extract the ZIP first. Skip the repository's debloat and optimization steps for recovery.
 
 1. Double-click **01-PC-Model.bat**. Note the manufacturer, model, Windows edition and build. No serial number needed.
