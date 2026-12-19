@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:30:18Z",
-  "source_commit": "b3e0a7c30c441d631906eb60f29c7268758d305e",
+  "generated_at": "2026-12-19T17:31:25Z",
+  "source_commit": "d95e0320bd27d3a356093b2cfbc0afa3a68866eb",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 85,
+    "tracked_files": 86,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 85,
+    "total_files": 86,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -58,7 +58,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 33
+        "file_count": 34
       },
       {
         "path": "debloat",
@@ -340,6 +340,11 @@
         "extension": ".bat"
       },
       {
+        "path": "RepairKit/30-Visual-Profile.bat",
+        "name": "30-Visual-Profile.bat",
+        "extension": ".bat"
+      },
+      {
         "path": "RepairKit/HP-Performance.md",
         "name": "HP-Performance.md",
         "extension": ".md"
@@ -602,6 +607,48 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "d95e0320bd27d3a356093b2cfbc0afa3a68866eb",
+      "type": "commit",
+      "title": "Add reversible per-user motion preferences to RepairKit/README.md",
+      "timestamp": "2026-12-19T11:31:11-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/d95e0320bd27d3a356093b2cfbc0afa3a68866eb"
+    },
+    {
+      "id": "d3ba5a7064a25eb32798ea7320c590a4353fe217",
+      "type": "commit",
+      "title": "Add reversible per-user motion preferences to README.md",
+      "timestamp": "2026-12-19T11:31:10-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/d3ba5a7064a25eb32798ea7320c590a4353fe217"
+    },
+    {
+      "id": "4e0b634993e5b129915fcde588cfe7a436c3a3ef",
+      "type": "commit",
+      "title": "Add reversible per-user motion preferences to RepairKit/20-Dashboard.bat",
+      "timestamp": "2026-12-19T11:31:08-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/4e0b634993e5b129915fcde588cfe7a436c3a3ef"
+    },
+    {
+      "id": "54b1fbaa9d84bead21fa9e61482dfe39d53b5eed",
+      "type": "commit",
+      "title": "Add reversible per-user motion preferences to RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:31:07-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/54b1fbaa9d84bead21fa9e61482dfe39d53b5eed"
+    },
+    {
+      "id": "2d097cd971c2ddf4b680bb16bc61410d824b2ae4",
+      "type": "commit",
+      "title": "Add reversible per-user motion preferences to RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:31:06-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/2d097cd971c2ddf4b680bb16bc61410d824b2ae4"
+    },
+    {
+      "id": "0c46f5488057208022cea3360789a203cdc40a0d",
+      "type": "commit",
+      "title": "Add reversible per-user motion preferences to RepairKit/30-Visual-Profile.bat",
+      "timestamp": "2026-12-19T11:31:04-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/0c46f5488057208022cea3360789a203cdc40a0d"
+    },
+    {
       "id": "b3e0a7c30c441d631906eb60f29c7268758d305e",
       "type": "commit",
       "title": "Add storage and application dependency reports to RepairKit/README.md",
@@ -628,48 +675,6 @@
       "title": "Add storage and application dependency reports to RepairKit/18-Check-Kit.bat",
       "timestamp": "2026-12-19T11:29:58-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/689cfcb436b4d6a1f38395d377520df202e8638a"
-    },
-    {
-      "id": "51c7429a1de507a79246f8c56758d57f75af38eb",
-      "type": "commit",
-      "title": "Add storage and application dependency reports to RepairKit/START-HERE.bat",
-      "timestamp": "2026-12-19T11:29:56-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/51c7429a1de507a79246f8c56758d57f75af38eb"
-    },
-    {
-      "id": "8bde0f7918d3231e183d7103447d986de63ec84d",
-      "type": "commit",
-      "title": "Add storage and application dependency reports to RepairKit/29-App-Dependencies.bat",
-      "timestamp": "2026-12-19T11:29:55-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/8bde0f7918d3231e183d7103447d986de63ec84d"
-    },
-    {
-      "id": "13f8afb92135c410d6bef1c1e760e4672b1a7784",
-      "type": "commit",
-      "title": "Add storage and application dependency reports to RepairKit/28-Storage.bat",
-      "timestamp": "2026-12-19T11:29:53-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/13f8afb92135c410d6bef1c1e760e4672b1a7784"
-    },
-    {
-      "id": "e30e9702fe27f25205463fea6f946ecf6d5bdb13",
-      "type": "commit",
-      "title": "Add boot comparison and startup review to RepairKit/README.md",
-      "timestamp": "2026-12-19T11:28:36-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/e30e9702fe27f25205463fea6f946ecf6d5bdb13"
-    },
-    {
-      "id": "8d486db393b0859dd91f451a994a33e0e711c59a",
-      "type": "commit",
-      "title": "Add boot comparison and startup review to README.md",
-      "timestamp": "2026-12-19T11:28:34-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/8d486db393b0859dd91f451a994a33e0e711c59a"
-    },
-    {
-      "id": "dcb9d3b3951e20c29c52872dc161aaab8aaba4d8",
-      "type": "commit",
-      "title": "Add boot comparison and startup review to RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:28:33-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/dcb9d3b3951e20c29c52872dc161aaab8aaba4d8"
     }
   ],
   "links": [
