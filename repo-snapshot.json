@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:28:50Z",
-  "source_commit": "e30e9702fe27f25205463fea6f946ecf6d5bdb13",
+  "generated_at": "2026-12-19T17:30:18Z",
+  "source_commit": "b3e0a7c30c441d631906eb60f29c7268758d305e",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 83,
+    "tracked_files": 85,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 83,
+    "total_files": 85,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -58,7 +58,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 31
+        "file_count": 33
       },
       {
         "path": "debloat",
@@ -330,6 +330,16 @@
         "extension": ".bat"
       },
       {
+        "path": "RepairKit/28-Storage.bat",
+        "name": "28-Storage.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/29-App-Dependencies.bat",
+        "name": "29-App-Dependencies.bat",
+        "extension": ".bat"
+      },
+      {
         "path": "RepairKit/HP-Performance.md",
         "name": "HP-Performance.md",
         "extension": ".md"
@@ -592,6 +602,55 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "b3e0a7c30c441d631906eb60f29c7268758d305e",
+      "type": "commit",
+      "title": "Add storage and application dependency reports to RepairKit/README.md",
+      "timestamp": "2026-12-19T11:30:03-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/b3e0a7c30c441d631906eb60f29c7268758d305e"
+    },
+    {
+      "id": "ca3136eba23ce47c8c53be3d050770fad0f6d561",
+      "type": "commit",
+      "title": "Add storage and application dependency reports to README.md",
+      "timestamp": "2026-12-19T11:30:02-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/ca3136eba23ce47c8c53be3d050770fad0f6d561"
+    },
+    {
+      "id": "8549f3f4ff0dc497888716afcaa3a3a7cba6fb20",
+      "type": "commit",
+      "title": "Add storage and application dependency reports to RepairKit/20-Dashboard.bat",
+      "timestamp": "2026-12-19T11:29:59-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/8549f3f4ff0dc497888716afcaa3a3a7cba6fb20"
+    },
+    {
+      "id": "689cfcb436b4d6a1f38395d377520df202e8638a",
+      "type": "commit",
+      "title": "Add storage and application dependency reports to RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:29:58-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/689cfcb436b4d6a1f38395d377520df202e8638a"
+    },
+    {
+      "id": "51c7429a1de507a79246f8c56758d57f75af38eb",
+      "type": "commit",
+      "title": "Add storage and application dependency reports to RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:29:56-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/51c7429a1de507a79246f8c56758d57f75af38eb"
+    },
+    {
+      "id": "8bde0f7918d3231e183d7103447d986de63ec84d",
+      "type": "commit",
+      "title": "Add storage and application dependency reports to RepairKit/29-App-Dependencies.bat",
+      "timestamp": "2026-12-19T11:29:55-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/8bde0f7918d3231e183d7103447d986de63ec84d"
+    },
+    {
+      "id": "13f8afb92135c410d6bef1c1e760e4672b1a7784",
+      "type": "commit",
+      "title": "Add storage and application dependency reports to RepairKit/28-Storage.bat",
+      "timestamp": "2026-12-19T11:29:53-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/13f8afb92135c410d6bef1c1e760e4672b1a7784"
+    },
+    {
       "id": "e30e9702fe27f25205463fea6f946ecf6d5bdb13",
       "type": "commit",
       "title": "Add boot comparison and startup review to RepairKit/README.md",
@@ -611,55 +670,6 @@
       "title": "Add boot comparison and startup review to RepairKit/20-Dashboard.bat",
       "timestamp": "2026-12-19T11:28:33-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/dcb9d3b3951e20c29c52872dc161aaab8aaba4d8"
-    },
-    {
-      "id": "e69c457c6edffe1a8bf82562d8a5c0848ecd1c23",
-      "type": "commit",
-      "title": "Add boot comparison and startup review to RepairKit/18-Check-Kit.bat",
-      "timestamp": "2026-12-19T11:28:31-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/e69c457c6edffe1a8bf82562d8a5c0848ecd1c23"
-    },
-    {
-      "id": "19394e25734a963a500dac8dffe51032c98f74d3",
-      "type": "commit",
-      "title": "Add boot comparison and startup review to RepairKit/START-HERE.bat",
-      "timestamp": "2026-12-19T11:28:30-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/19394e25734a963a500dac8dffe51032c98f74d3"
-    },
-    {
-      "id": "ba0c19b45941f53fa6c65a8c4984f345689ea7d6",
-      "type": "commit",
-      "title": "Add boot comparison and startup review to RepairKit/27-Startup-Review.bat",
-      "timestamp": "2026-12-19T11:28:29-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/ba0c19b45941f53fa6c65a8c4984f345689ea7d6"
-    },
-    {
-      "id": "b3f17f319bdb5ff156f9968b3b5c8ac10447e8de",
-      "type": "commit",
-      "title": "Add boot comparison and startup review to RepairKit/26-Boot-History.bat",
-      "timestamp": "2026-12-19T11:28:27-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/b3f17f319bdb5ff156f9968b3b5c8ac10447e8de"
-    },
-    {
-      "id": "902cdb81835fadeb12ba62bee1a4d7a37d899be2",
-      "type": "commit",
-      "title": "Record and selectively undo service startup changes in RepairKit/README.md",
-      "timestamp": "2026-12-19T11:27:20-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/902cdb81835fadeb12ba62bee1a4d7a37d899be2"
-    },
-    {
-      "id": "b4d97309da1a6396e9453a692d76f771fa8b9861",
-      "type": "commit",
-      "title": "Record and selectively undo service startup changes in README.md",
-      "timestamp": "2026-12-19T11:27:18-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/b4d97309da1a6396e9453a692d76f771fa8b9861"
-    },
-    {
-      "id": "5a6c8a716d1cddc3140e50c82dcd4fe13a64622b",
-      "type": "commit",
-      "title": "Record and selectively undo service startup changes in RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:27:17-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/5a6c8a716d1cddc3140e50c82dcd4fe13a64622b"
     }
   ],
   "links": [
