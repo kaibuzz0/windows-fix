@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:22:43Z",
-  "source_commit": "b4b8ec6533c81f18250370337c3f62f9ecbe1cd0",
+  "generated_at": "2026-12-19T17:23:51Z",
+  "source_commit": "9bae24b3f8b3b83f5c08bdf3841d4df49b449789",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 76,
+    "tracked_files": 77,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 76,
+    "total_files": 77,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -58,7 +58,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 24
+        "file_count": 25
       },
       {
         "path": "debloat",
@@ -292,6 +292,11 @@
       {
         "path": "RepairKit/20-Dashboard.bat",
         "name": "20-Dashboard.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/21-Event-History.bat",
+        "name": "21-Event-History.bat",
         "extension": ".bat"
       },
       {
@@ -557,6 +562,48 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "9bae24b3f8b3b83f5c08bdf3841d4df49b449789",
+      "type": "commit",
+      "title": "Add local crash and update history to RepairKit/README.md",
+      "timestamp": "2026-12-19T11:23:37-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/9bae24b3f8b3b83f5c08bdf3841d4df49b449789"
+    },
+    {
+      "id": "cef389ae701c81482beb135cad6978c01f00d333",
+      "type": "commit",
+      "title": "Add local crash and update history to README.md",
+      "timestamp": "2026-12-19T11:23:35-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/cef389ae701c81482beb135cad6978c01f00d333"
+    },
+    {
+      "id": "f31741e0d0331dd06ca58761f2abc1b81a0df17e",
+      "type": "commit",
+      "title": "Add local crash and update history to RepairKit/20-Dashboard.bat",
+      "timestamp": "2026-12-19T11:23:34-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/f31741e0d0331dd06ca58761f2abc1b81a0df17e"
+    },
+    {
+      "id": "1b0e1dd459a0d51b23441e13c125a3d452a40ebe",
+      "type": "commit",
+      "title": "Add local crash and update history to RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:23:32-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/1b0e1dd459a0d51b23441e13c125a3d452a40ebe"
+    },
+    {
+      "id": "ee1ea947e5ae82bd5e226a07e7959da1530074cc",
+      "type": "commit",
+      "title": "Add local crash and update history to RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:23:31-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/ee1ea947e5ae82bd5e226a07e7959da1530074cc"
+    },
+    {
+      "id": "5abac51eb088f17b54c7c2fdef7dafc38496dc5e",
+      "type": "commit",
+      "title": "Add local crash and update history to RepairKit/21-Event-History.bat",
+      "timestamp": "2026-12-19T11:23:30-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/5abac51eb088f17b54c7c2fdef7dafc38496dc5e"
+    },
+    {
       "id": "b4b8ec6533c81f18250370337c3f62f9ecbe1cd0",
       "type": "commit",
       "title": "Integrate guided Windows Forms dashboard in RepairKit/README.md",
@@ -583,48 +630,6 @@
       "title": "Integrate guided Windows Forms dashboard in RepairKit/START-HERE.bat",
       "timestamp": "2026-12-19T11:22:19-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/773e109a3e369fe7b7dcc9710a3bcab96c300dbe"
-    },
-    {
-      "id": "bbdb62b6f84eb40c421540b3209b5815f590ab14",
-      "type": "commit",
-      "title": "Integrate guided Windows Forms dashboard in OPEN-WINDOWS-FIX.bat",
-      "timestamp": "2026-12-19T11:22:17-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/bbdb62b6f84eb40c421540b3209b5815f590ab14"
-    },
-    {
-      "id": "3939059b40b7690a4c0cacdcc289d3532948da36",
-      "type": "commit",
-      "title": "Integrate guided Windows Forms dashboard in RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:22:16-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/3939059b40b7690a4c0cacdcc289d3532948da36"
-    },
-    {
-      "id": "46ba50d7bd34a68dd74955f2d36f6fef94f0114c",
-      "type": "commit",
-      "title": "Add guided PC checks and clear recovery choices in RepairKit/README.md",
-      "timestamp": "2026-12-19T11:20:44-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/46ba50d7bd34a68dd74955f2d36f6fef94f0114c"
-    },
-    {
-      "id": "69082833e40a57b58ea400ae29c56c9475925075",
-      "type": "commit",
-      "title": "Add guided PC checks and clear recovery choices in README.md",
-      "timestamp": "2026-12-19T11:20:43-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/69082833e40a57b58ea400ae29c56c9475925075"
-    },
-    {
-      "id": "b9d03e864667bdf5557c82de4046c18f2d1de39b",
-      "type": "commit",
-      "title": "Add guided PC checks and clear recovery choices in START-HERE.bat",
-      "timestamp": "2026-12-19T11:20:42-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/b9d03e864667bdf5557c82de4046c18f2d1de39b"
-    },
-    {
-      "id": "9b311154f5a6d5176c89849f796615b9198e8ef2",
-      "type": "commit",
-      "title": "Add guided PC checks and clear recovery choices in RepairKit/18-Check-Kit.bat",
-      "timestamp": "2026-12-19T11:20:41-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/9b311154f5a6d5176c89849f796615b9198e8ef2"
     }
   ],
   "links": [
