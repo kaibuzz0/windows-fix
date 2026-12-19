@@ -4,6 +4,8 @@ cd /d "%SystemRoot%\System32" || exit /b 1
 set "PATH=%SystemRoot%\System32;%SystemRoot%;%SystemRoot%\System32\WindowsPowerShell\v1.0"
 echo WINDOWS FIX - choose one task. Reopen this menu for the next task.
 echo A star means administrator rights are required. Approve only trusted scripts.
+echo O    22 Battery, storage and cooling
+echo P    23 Memory and test history
 echo N    21 Crash and update history
 echo K    20 Open graphical dashboard
 echo J    19 GUIDE ME - start here if unsure. No repairs.
@@ -25,7 +27,7 @@ echo F    15 Quiet Profile
 echo G    16 Performance Tools
 echo H    17 Measure and compare performance
 echo I    18 Check kit files and syntax
-choice.exe /C 123456789ABCDEFGHIJKNX /N /M "Select a key or X to exit: "
+choice.exe /C 123456789ABCDEFGHIJKNOPX /N /M "Select a key or X to exit: "
 set "pick=%errorlevel%"
 set "task="
 if "%pick%"=="1" set "task=01-PC-Model.bat"
@@ -49,6 +51,8 @@ if "%pick%"=="18" set "task=18-Check-Kit.bat"
 if "%pick%"=="19" set "task=19-Guide-Me.bat"
 if "%pick%"=="20" set "task=20-Dashboard.bat"
 if "%pick%"=="21" set "task=21-Event-History.bat"
+if "%pick%"=="22" set "task=22-Hardware.bat"
+if "%pick%"=="23" set "task=23-Memory.bat"
 if not defined task exit /b 0
 set "kitfile=%~dp0%task%"
 if not exist "%kitfile%" (
