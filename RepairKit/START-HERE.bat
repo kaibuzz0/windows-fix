@@ -1,0 +1,54 @@
+@echo off
+setlocal EnableExtensions DisableDelayedExpansion
+cd /d "%SystemRoot%\System32" || exit /b 1
+set "PATH=%SystemRoot%\System32;%SystemRoot%;%SystemRoot%\System32\WindowsPowerShell\v1.0"
+echo WINDOWS FIX - choose one task. Reopen this menu for the next task.
+echo A star means administrator rights are required. Approve only trusted scripts.
+echo 1    01 PC Model
+echo 2  * 02 Check Windows
+echo 3  * 03 Repair Windows
+echo 4    04 System Restore
+echo 5    05 Windows 11 Recovery
+echo 6    06 HP Envy Check
+echo 7    07 Fan and Load
+echo 8    08 Balanced Power
+echo 9  * 09 Service Recovery
+echo A    10 Startup Review
+echo B    11 App Review
+echo C    12 Upgrade Snapshot
+echo D  * 13 Export Drivers
+echo E    14 Recovery Tools
+echo F    15 Quiet Profile
+echo G    16 Performance Tools
+choice.exe /C 123456789ABCDEFGX /N /M "Select a key or X to exit: "
+set "task="
+set "pick=%errorlevel%"
+if "%pick%"=="1" set "task=01-PC-Model.bat"
+if "%pick%"=="2" set "task=02-Check-Windows.bat"
+if "%pick%"=="3" set "task=03-Repair-Windows.bat"
+if "%pick%"=="4" set "task=04-System-Restore.bat"
+if "%pick%"=="5" set "task=05-Windows-11-Recovery.bat"
+if "%pick%"=="6" set "task=06-HP-Envy-Check.bat"
+if "%pick%"=="7" set "task=07-Fan-and-Load.bat"
+if "%pick%"=="8" set "task=08-Balanced-Power.bat"
+if "%pick%"=="9" set "task=09-Service-Recovery.bat"
+if "%pick%"=="10" set "task=10-Startup-Review.bat"
+if "%pick%"=="11" set "task=11-App-Review.bat"
+if "%pick%"=="12" set "task=12-Upgrade-Snapshot.bat"
+if "%pick%"=="13" set "task=13-Export-Drivers.bat"
+if "%pick%"=="14" set "task=14-Recovery-Tools.bat"
+if "%pick%"=="15" set "task=15-Quiet-Profile.bat"
+if "%pick%"=="16" set "task=16-Performance-Tools.bat"
+if not defined task exit /b 0
+set "kitfile=%~dp0%task%"
+if not exist "%kitfile%" (
+ echo Missing file. Extract the whole RepairKit folder first.
+ pause
+ exit /b 1
+)
+for %%N in (2 3 9 13) do if "%pick%"=="%%N" goto admin
+"%kitfile%"
+exit /b
+:admin
+powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; Start-Process -FilePath $env:kitfile -Verb RunAs"
+if errorlevel 1 pause
