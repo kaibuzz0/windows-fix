@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:15:54Z",
-  "source_commit": "27f6f777a0e13414e449b44132ea9d504979275b",
+  "generated_at": "2026-12-19T17:17:25Z",
+  "source_commit": "0f1a6777f22f966e9837bfdf39e35443a4af42cf",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 71,
+    "tracked_files": 73,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 71,
+    "total_files": 73,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -57,7 +57,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 20
+        "file_count": 22
       },
       {
         "path": "debloat",
@@ -266,6 +266,16 @@
       {
         "path": "RepairKit/16-Performance-Tools.bat",
         "name": "16-Performance-Tools.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/17-Measure-Performance.bat",
+        "name": "17-Measure-Performance.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/18-Check-Kit.bat",
+        "name": "18-Check-Kit.bat",
         "extension": ".bat"
       },
       {
@@ -531,6 +541,34 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "0f1a6777f22f966e9837bfdf39e35443a4af42cf",
+      "type": "commit",
+      "title": "Integrate performance comparisons and kit validation in README.md",
+      "timestamp": "2026-12-19T11:17:13-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/0f1a6777f22f966e9837bfdf39e35443a4af42cf"
+    },
+    {
+      "id": "71a0e9999bdac80bf7d21d41434391b4593f332b",
+      "type": "commit",
+      "title": "Integrate performance comparisons and kit validation in START-HERE.bat",
+      "timestamp": "2026-12-19T11:17:12-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/71a0e9999bdac80bf7d21d41434391b4593f332b"
+    },
+    {
+      "id": "f4421ac2854a449243352b25a0055690300f1768",
+      "type": "commit",
+      "title": "Integrate performance comparisons and kit validation in 18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:17:10-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/f4421ac2854a449243352b25a0055690300f1768"
+    },
+    {
+      "id": "6eb6ef9b7fe4a44082ab640b44c07f1fa751c718",
+      "type": "commit",
+      "title": "Integrate performance comparisons and kit validation in 17-Measure-Performance.bat",
+      "timestamp": "2026-12-19T11:17:09-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/6eb6ef9b7fe4a44082ab640b44c07f1fa751c718"
+    },
+    {
       "id": "27f6f777a0e13414e449b44132ea9d504979275b",
       "type": "commit",
       "title": "Prioritize repair launcher and upgrade recovery guidance",
@@ -571,34 +609,6 @@
       "title": "Add 15-Quiet-Profile.bat for Windows upgrade and recovery",
       "timestamp": "2026-12-19T11:15:26-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/668e0902bb0f600a40f10471c95086b0fd8a34d9"
-    },
-    {
-      "id": "de077db83c9144fb4d81b1162dcbaba4d155df4d",
-      "type": "commit",
-      "title": "Add 14-Recovery-Tools.bat for Windows upgrade and recovery",
-      "timestamp": "2026-12-19T11:15:25-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/de077db83c9144fb4d81b1162dcbaba4d155df4d"
-    },
-    {
-      "id": "9c4c909a245d39a48383e69245dd9cfec43a9def",
-      "type": "commit",
-      "title": "Add 13-Export-Drivers.bat for Windows upgrade and recovery",
-      "timestamp": "2026-12-19T11:15:24-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/9c4c909a245d39a48383e69245dd9cfec43a9def"
-    },
-    {
-      "id": "d0e51f340b11eadf6707569279f23cf4b2d484a8",
-      "type": "commit",
-      "title": "Add 12-Upgrade-Snapshot.bat for Windows upgrade and recovery",
-      "timestamp": "2026-12-19T11:15:23-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/d0e51f340b11eadf6707569279f23cf4b2d484a8"
-    },
-    {
-      "id": "9da2b4d27fbadfaed40c7e5e64a50f44b494b648",
-      "type": "commit",
-      "title": "Add HP-Performance.md for targeted HP performance recovery",
-      "timestamp": "2026-12-19T11:13:10-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/9da2b4d27fbadfaed40c7e5e64a50f44b494b648"
     }
   ],
   "links": [
