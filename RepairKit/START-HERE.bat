@@ -7,6 +7,7 @@ echo A star means administrator rights are required. Approve only trusted script
 echo O    22 Battery, storage and cooling
 echo S    26 Boot history and comparison
 echo U    28 Storage usage
+echo Z    32 Service dependencies
 echo Y    31 System health summary
 echo W    30 Reduced motion and undo
 echo V    29 App dependencies
@@ -35,7 +36,7 @@ echo F    15 Quiet Profile
 echo G    16 Performance Tools
 echo H    17 Measure and compare performance
 echo I    18 Check kit files and syntax
-choice.exe /C 123456789ABCDEFGHIJKNOPQRSTUVWYX /N /M "Select a key or X to exit: "
+choice.exe /C 123456789ABCDEFGHIJKNOPQRSTUVWYZX /N /M "Select a key or X to exit: "
 set "pick=%errorlevel%"
 set "task="
 if "%pick%"=="1" set "task=01-PC-Model.bat"
@@ -69,6 +70,7 @@ if "%pick%"=="28" set "task=28-Storage.bat"
 if "%pick%"=="29" set "task=29-App-Dependencies.bat"
 if "%pick%"=="30" set "task=30-Visual-Profile.bat"
 if "%pick%"=="31" set "task=31-Health.bat"
+if "%pick%"=="32" set "task=32-Service-Map.bat"
 if not defined task exit /b 0
 set "kitfile=%~dp0%task%"
 if not exist "%kitfile%" (
