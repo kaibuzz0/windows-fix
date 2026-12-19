@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:25:03Z",
-  "source_commit": "de39596440e89304195c1b62117ee2e62aa42da6",
+  "generated_at": "2026-12-19T17:26:22Z",
+  "source_commit": "35d8b8b90d4be474dec71d2b906164070196d59a",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 79,
+    "tracked_files": 80,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 79,
+    "total_files": 80,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -58,7 +58,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 27
+        "file_count": 28
       },
       {
         "path": "debloat",
@@ -307,6 +307,11 @@
       {
         "path": "RepairKit/23-Memory.bat",
         "name": "23-Memory.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/24-Service-Help.bat",
+        "name": "24-Service-Help.bat",
         "extension": ".bat"
       },
       {
@@ -572,6 +577,48 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "35d8b8b90d4be474dec71d2b906164070196d59a",
+      "type": "commit",
+      "title": "Add guided Windows service repair to RepairKit/README.md",
+      "timestamp": "2026-12-19T11:26:00-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/35d8b8b90d4be474dec71d2b906164070196d59a"
+    },
+    {
+      "id": "c74e0e35ae7e692e4f03120830d51c5c00682a4b",
+      "type": "commit",
+      "title": "Add guided Windows service repair to README.md",
+      "timestamp": "2026-12-19T11:25:59-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/c74e0e35ae7e692e4f03120830d51c5c00682a4b"
+    },
+    {
+      "id": "179aa2175b74f94e0e62b67dfbf328cdd8043e80",
+      "type": "commit",
+      "title": "Add guided Windows service repair to RepairKit/20-Dashboard.bat",
+      "timestamp": "2026-12-19T11:25:58-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/179aa2175b74f94e0e62b67dfbf328cdd8043e80"
+    },
+    {
+      "id": "4d56e26470b565018b4196c611bc63aaa6ed4607",
+      "type": "commit",
+      "title": "Add guided Windows service repair to RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:25:56-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/4d56e26470b565018b4196c611bc63aaa6ed4607"
+    },
+    {
+      "id": "6f20d66d434166052ca6c839cb3f240e09bc96d5",
+      "type": "commit",
+      "title": "Add guided Windows service repair to RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:25:55-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/6f20d66d434166052ca6c839cb3f240e09bc96d5"
+    },
+    {
+      "id": "6b6e409dfcdf22db2221c8121f4bd25f6e325600",
+      "type": "commit",
+      "title": "Add guided Windows service repair to RepairKit/24-Service-Help.bat",
+      "timestamp": "2026-12-19T11:25:53-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/6b6e409dfcdf22db2221c8121f4bd25f6e325600"
+    },
+    {
       "id": "de39596440e89304195c1b62117ee2e62aa42da6",
       "type": "commit",
       "title": "Add hardware and memory diagnostics to RepairKit/README.md",
@@ -598,48 +645,6 @@
       "title": "Add hardware and memory diagnostics to RepairKit/18-Check-Kit.bat",
       "timestamp": "2026-12-19T11:24:44-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/985054b693d5fa23fe6a58460207289540c398c4"
-    },
-    {
-      "id": "4c34df103fd9aaa29dbdc33f9d7b6fdb0ab68fea",
-      "type": "commit",
-      "title": "Add hardware and memory diagnostics to RepairKit/START-HERE.bat",
-      "timestamp": "2026-12-19T11:24:43-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/4c34df103fd9aaa29dbdc33f9d7b6fdb0ab68fea"
-    },
-    {
-      "id": "c43a2f305233fa6e129e607ac8d37515c70bb34c",
-      "type": "commit",
-      "title": "Add hardware and memory diagnostics to RepairKit/23-Memory.bat",
-      "timestamp": "2026-12-19T11:24:42-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/c43a2f305233fa6e129e607ac8d37515c70bb34c"
-    },
-    {
-      "id": "f0debbd64e7fe158abf57b8f2273c398aec932af",
-      "type": "commit",
-      "title": "Add hardware and memory diagnostics to RepairKit/22-Hardware.bat",
-      "timestamp": "2026-12-19T11:24:40-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/f0debbd64e7fe158abf57b8f2273c398aec932af"
-    },
-    {
-      "id": "9bae24b3f8b3b83f5c08bdf3841d4df49b449789",
-      "type": "commit",
-      "title": "Add local crash and update history to RepairKit/README.md",
-      "timestamp": "2026-12-19T11:23:37-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/9bae24b3f8b3b83f5c08bdf3841d4df49b449789"
-    },
-    {
-      "id": "cef389ae701c81482beb135cad6978c01f00d333",
-      "type": "commit",
-      "title": "Add local crash and update history to README.md",
-      "timestamp": "2026-12-19T11:23:35-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/cef389ae701c81482beb135cad6978c01f00d333"
-    },
-    {
-      "id": "f31741e0d0331dd06ca58761f2abc1b81a0df17e",
-      "type": "commit",
-      "title": "Add local crash and update history to RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:23:34-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/f31741e0d0331dd06ca58761f2abc1b81a0df17e"
     }
   ],
   "links": [
