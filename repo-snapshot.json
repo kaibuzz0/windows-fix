@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:37:55Z",
-  "source_commit": "3c06fdbf5cf2a9e47e7a65f936bc7922a8dec6c0",
+  "generated_at": "2026-12-19T17:40:32Z",
+  "source_commit": "c22ef616852bffc315bf00b0bdff67d788246db2",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 90,
+    "tracked_files": 94,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 90,
+    "total_files": 94,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -58,7 +58,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 38
+        "file_count": 42
       },
       {
         "path": "debloat",
@@ -365,6 +365,26 @@
         "extension": ".bat"
       },
       {
+        "path": "RepairKit/35-Firewall.bat",
+        "name": "35-Firewall.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/36-Disconnect.bat",
+        "name": "36-Disconnect.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/37-Defender.bat",
+        "name": "37-Defender.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/38-Remote-Access.bat",
+        "name": "38-Remote-Access.bat",
+        "extension": ".bat"
+      },
+      {
         "path": "RepairKit/HP-Performance.md",
         "name": "HP-Performance.md",
         "extension": ".md"
@@ -627,74 +647,74 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "c22ef616852bffc315bf00b0bdff67d788246db2",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in RepairKit/README.md",
+      "timestamp": "2026-12-19T11:40:05-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/c22ef616852bffc315bf00b0bdff67d788246db2"
+    },
+    {
+      "id": "6d4d93dd777f11456cf61e38027ffe6cf65fdeb1",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in README.md",
+      "timestamp": "2026-12-19T11:40:03-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/6d4d93dd777f11456cf61e38027ffe6cf65fdeb1"
+    },
+    {
+      "id": "a9a15debcc522ff3f2d762ebe8a0a2eb1722a9c0",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:40:02-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/a9a15debcc522ff3f2d762ebe8a0a2eb1722a9c0"
+    },
+    {
+      "id": "fae5d57747a3753e457a6199150222b5d2804e83",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:40:01-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/fae5d57747a3753e457a6199150222b5d2804e83"
+    },
+    {
+      "id": "f818e016f1bed407668cf01590f53fb09d5e02f0",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in RepairKit/20-Dashboard.bat",
+      "timestamp": "2026-12-19T11:39:59-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/f818e016f1bed407668cf01590f53fb09d5e02f0"
+    },
+    {
+      "id": "73b11d3826cf8a745f4a1f34b6cd996add084514",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in RepairKit/38-Remote-Access.bat",
+      "timestamp": "2026-12-19T11:39:57-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/73b11d3826cf8a745f4a1f34b6cd996add084514"
+    },
+    {
+      "id": "4f1bcb4d73a97e4a705269558e46ecb1866f87d9",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in RepairKit/37-Defender.bat",
+      "timestamp": "2026-12-19T11:39:56-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/4f1bcb4d73a97e4a705269558e46ecb1866f87d9"
+    },
+    {
+      "id": "13bbd5d5c8ba7cb50045d2990bff5c61c16c429e",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in RepairKit/36-Disconnect.bat",
+      "timestamp": "2026-12-19T11:39:55-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/13bbd5d5c8ba7cb50045d2990bff5c61c16c429e"
+    },
+    {
+      "id": "8b59cc616e92c4a8ae8a834ee15b1ea120bcc0b6",
+      "type": "commit",
+      "title": "Add local PC protection and incident guidance in RepairKit/35-Firewall.bat",
+      "timestamp": "2026-12-19T11:39:54-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/8b59cc616e92c4a8ae8a834ee15b1ea120bcc0b6"
+    },
+    {
       "id": "3c06fdbf5cf2a9e47e7a65f936bc7922a8dec6c0",
       "type": "commit",
       "title": "Add local Windows connectivity checks to RepairKit/README.md",
       "timestamp": "2026-12-19T11:37:34-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/3c06fdbf5cf2a9e47e7a65f936bc7922a8dec6c0"
-    },
-    {
-      "id": "56a6f778e051abc4c7a3f3900005f982efa80bd8",
-      "type": "commit",
-      "title": "Add local Windows connectivity checks to README.md",
-      "timestamp": "2026-12-19T11:37:33-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/56a6f778e051abc4c7a3f3900005f982efa80bd8"
-    },
-    {
-      "id": "082a5c90027bff2295fa0c76a7394202ac3fc103",
-      "type": "commit",
-      "title": "Add local Windows connectivity checks to RepairKit/18-Check-Kit.bat",
-      "timestamp": "2026-12-19T11:37:32-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/082a5c90027bff2295fa0c76a7394202ac3fc103"
-    },
-    {
-      "id": "a1423cb785e23c9cc86a2cf58bfb6fd87be37cc8",
-      "type": "commit",
-      "title": "Add local Windows connectivity checks to RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:37:30-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/a1423cb785e23c9cc86a2cf58bfb6fd87be37cc8"
-    },
-    {
-      "id": "197da9dd60d9c4e94776ca47ba6207ae9fb99b39",
-      "type": "commit",
-      "title": "Add local Windows connectivity checks to RepairKit/START-HERE.bat",
-      "timestamp": "2026-12-19T11:37:29-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/197da9dd60d9c4e94776ca47ba6207ae9fb99b39"
-    },
-    {
-      "id": "440d84c2370564bebabf19b1cc65415da7122bc0",
-      "type": "commit",
-      "title": "Add local Windows connectivity checks to RepairKit/34-Connection.bat",
-      "timestamp": "2026-12-19T11:37:27-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/440d84c2370564bebabf19b1cc65415da7122bc0"
-    },
-    {
-      "id": "322f3381578a478220d0984c5b26c81fddef67ee",
-      "type": "commit",
-      "title": "Add Windows Update diagnosis and numeric tool selection in RepairKit/README.md",
-      "timestamp": "2026-12-19T11:36:16-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/322f3381578a478220d0984c5b26c81fddef67ee"
-    },
-    {
-      "id": "3ce2f8752e52e829245a244b7b2456907efa7845",
-      "type": "commit",
-      "title": "Add Windows Update diagnosis and numeric tool selection in README.md",
-      "timestamp": "2026-12-19T11:36:15-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/3ce2f8752e52e829245a244b7b2456907efa7845"
-    },
-    {
-      "id": "5be14c5fcfcd969ef81d3c53ce6f27b7ef3829a0",
-      "type": "commit",
-      "title": "Add Windows Update diagnosis and numeric tool selection in RepairKit/18-Check-Kit.bat",
-      "timestamp": "2026-12-19T11:36:13-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/5be14c5fcfcd969ef81d3c53ce6f27b7ef3829a0"
-    },
-    {
-      "id": "8e38e673a4261f0170ad18f1e622c775478e1dc8",
-      "type": "commit",
-      "title": "Add Windows Update diagnosis and numeric tool selection in RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:36:12-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/8e38e673a4261f0170ad18f1e622c775478e1dc8"
     }
   ],
   "links": [
