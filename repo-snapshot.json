@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:06:35Z",
-  "source_commit": "3566a9537f0d200776efc4d2ded1c971d537cce9",
+  "generated_at": "2026-12-19T17:10:03Z",
+  "source_commit": "aa750478d793d737783c2920469d8b4eeec6e126",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 57,
+    "tracked_files": 58,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 57,
+    "total_files": 58,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -57,7 +57,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 6
+        "file_count": 7
       },
       {
         "path": "debloat",
@@ -211,6 +211,11 @@
       {
         "path": "RepairKit/05-Windows-11-Recovery.bat",
         "name": "05-Windows-11-Recovery.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/06-HP-Envy-Check.bat",
+        "name": "06-HP-Envy-Check.bat",
         "extension": ".bat"
       },
       {
@@ -461,6 +466,13 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "aa750478d793d737783c2920469d8b4eeec6e126",
+      "type": "commit",
+      "title": "Check HP ENVY product number and report device errors without serial numbers",
+      "timestamp": "2026-12-19T11:09:49-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/aa750478d793d737783c2920469d8b4eeec6e126"
+    },
+    {
       "id": "3566a9537f0d200776efc4d2ded1c971d537cce9",
       "type": "commit",
       "title": "Add Windows recovery kit README.md",
@@ -522,13 +534,6 @@
       "title": "v3.0: Security overhaul with safety features",
       "timestamp": "2026-07-23T19:25:55-05:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/13803269ba448bdd220699da165d1d22f45b3504"
-    },
-    {
-      "id": "895a10cfab9d2e786bf8b8a28daed810711cc418",
-      "type": "commit",
-      "title": "Complete v3.0 overhaul - Ultimate Windows Debloating System",
-      "timestamp": "2026-07-17T04:24:50Z",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/895a10cfab9d2e786bf8b8a28daed810711cc418"
     }
   ],
   "links": [
