@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:13:25Z",
-  "source_commit": "9da2b4d27fbadfaed40c7e5e64a50f44b494b648",
+  "generated_at": "2026-12-19T17:15:54Z",
+  "source_commit": "27f6f777a0e13414e449b44132ea9d504979275b",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 64,
+    "tracked_files": 71,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 64,
+    "total_files": 71,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -57,7 +57,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 13
+        "file_count": 20
       },
       {
         "path": "debloat",
@@ -244,6 +244,31 @@
         "extension": ".bat"
       },
       {
+        "path": "RepairKit/12-Upgrade-Snapshot.bat",
+        "name": "12-Upgrade-Snapshot.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/13-Export-Drivers.bat",
+        "name": "13-Export-Drivers.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/14-Recovery-Tools.bat",
+        "name": "14-Recovery-Tools.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/15-Quiet-Profile.bat",
+        "name": "15-Quiet-Profile.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/16-Performance-Tools.bat",
+        "name": "16-Performance-Tools.bat",
+        "extension": ".bat"
+      },
+      {
         "path": "RepairKit/HP-Performance.md",
         "name": "HP-Performance.md",
         "extension": ".md"
@@ -251,6 +276,16 @@
       {
         "path": "RepairKit/README.md",
         "name": "README.md",
+        "extension": ".md"
+      },
+      {
+        "path": "RepairKit/START-HERE.bat",
+        "name": "START-HERE.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/Upgrade-and-Recovery.md",
+        "name": "Upgrade-and-Recovery.md",
         "extension": ".md"
       },
       {
@@ -496,74 +531,74 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "27f6f777a0e13414e449b44132ea9d504979275b",
+      "type": "commit",
+      "title": "Prioritize repair launcher and upgrade recovery guidance",
+      "timestamp": "2026-12-19T11:15:39-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/27f6f777a0e13414e449b44132ea9d504979275b"
+    },
+    {
+      "id": "1162e5eef5978261a0b3a355c64f41ba3452c99a",
+      "type": "commit",
+      "title": "Prioritize repair launcher and upgrade recovery guidance",
+      "timestamp": "2026-12-19T11:15:38-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/1162e5eef5978261a0b3a355c64f41ba3452c99a"
+    },
+    {
+      "id": "653d418f4fcf912c2454d3b7a74ba2c6a3c9bbc3",
+      "type": "commit",
+      "title": "Add Upgrade-and-Recovery.md for Windows upgrade and recovery",
+      "timestamp": "2026-12-19T11:15:30-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/653d418f4fcf912c2454d3b7a74ba2c6a3c9bbc3"
+    },
+    {
+      "id": "3916dd96bee6cd688e147d795d06021f2b874792",
+      "type": "commit",
+      "title": "Add START-HERE.bat for Windows upgrade and recovery",
+      "timestamp": "2026-12-19T11:15:29-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/3916dd96bee6cd688e147d795d06021f2b874792"
+    },
+    {
+      "id": "b39576e740a3131869a32ecebf6be2656577fd1f",
+      "type": "commit",
+      "title": "Add 16-Performance-Tools.bat for Windows upgrade and recovery",
+      "timestamp": "2026-12-19T11:15:28-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/b39576e740a3131869a32ecebf6be2656577fd1f"
+    },
+    {
+      "id": "668e0902bb0f600a40f10471c95086b0fd8a34d9",
+      "type": "commit",
+      "title": "Add 15-Quiet-Profile.bat for Windows upgrade and recovery",
+      "timestamp": "2026-12-19T11:15:26-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/668e0902bb0f600a40f10471c95086b0fd8a34d9"
+    },
+    {
+      "id": "de077db83c9144fb4d81b1162dcbaba4d155df4d",
+      "type": "commit",
+      "title": "Add 14-Recovery-Tools.bat for Windows upgrade and recovery",
+      "timestamp": "2026-12-19T11:15:25-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/de077db83c9144fb4d81b1162dcbaba4d155df4d"
+    },
+    {
+      "id": "9c4c909a245d39a48383e69245dd9cfec43a9def",
+      "type": "commit",
+      "title": "Add 13-Export-Drivers.bat for Windows upgrade and recovery",
+      "timestamp": "2026-12-19T11:15:24-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/9c4c909a245d39a48383e69245dd9cfec43a9def"
+    },
+    {
+      "id": "d0e51f340b11eadf6707569279f23cf4b2d484a8",
+      "type": "commit",
+      "title": "Add 12-Upgrade-Snapshot.bat for Windows upgrade and recovery",
+      "timestamp": "2026-12-19T11:15:23-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/d0e51f340b11eadf6707569279f23cf4b2d484a8"
+    },
+    {
       "id": "9da2b4d27fbadfaed40c7e5e64a50f44b494b648",
       "type": "commit",
       "title": "Add HP-Performance.md for targeted HP performance recovery",
       "timestamp": "2026-12-19T11:13:10-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/9da2b4d27fbadfaed40c7e5e64a50f44b494b648"
-    },
-    {
-      "id": "6cc5a16b5092d9aac19919522bc2a25a3e383c12",
-      "type": "commit",
-      "title": "Add 11-App-Review.bat for targeted HP performance recovery",
-      "timestamp": "2026-12-19T11:13:09-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/6cc5a16b5092d9aac19919522bc2a25a3e383c12"
-    },
-    {
-      "id": "be99fc8d9844f0e3e854ab527b9adfaf52b0522b",
-      "type": "commit",
-      "title": "Add 10-Startup-Review.bat for targeted HP performance recovery",
-      "timestamp": "2026-12-19T11:13:08-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/be99fc8d9844f0e3e854ab527b9adfaf52b0522b"
-    },
-    {
-      "id": "050b3d494b0e351806934756173fe9cb21be7869",
-      "type": "commit",
-      "title": "Add 09-Service-Recovery.bat for targeted HP performance recovery",
-      "timestamp": "2026-12-19T11:13:07-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/050b3d494b0e351806934756173fe9cb21be7869"
-    },
-    {
-      "id": "44d21a7547db56f025cc2b51cf2e3148a737fc86",
-      "type": "commit",
-      "title": "Add 08-Balanced-Power.bat for targeted HP performance recovery",
-      "timestamp": "2026-12-19T11:13:06-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/44d21a7547db56f025cc2b51cf2e3148a737fc86"
-    },
-    {
-      "id": "53f3e225908179e8d42acc619f79b433c33dd089",
-      "type": "commit",
-      "title": "Add 07-Fan-and-Load.bat for targeted HP performance recovery",
-      "timestamp": "2026-12-19T11:13:05-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/53f3e225908179e8d42acc619f79b433c33dd089"
-    },
-    {
-      "id": "aa750478d793d737783c2920469d8b4eeec6e126",
-      "type": "commit",
-      "title": "Check HP ENVY product number and report device errors without serial numbers",
-      "timestamp": "2026-12-19T11:09:49-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/aa750478d793d737783c2920469d8b4eeec6e126"
-    },
-    {
-      "id": "3566a9537f0d200776efc4d2ded1c971d537cce9",
-      "type": "commit",
-      "title": "Add Windows recovery kit README.md",
-      "timestamp": "2026-12-19T11:06:19-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/3566a9537f0d200776efc4d2ded1c971d537cce9"
-    },
-    {
-      "id": "d37777aee3fdaa69721313560e3d5c627e3a2baa",
-      "type": "commit",
-      "title": "Add Windows recovery kit 05-Windows-11-Recovery.bat",
-      "timestamp": "2026-12-19T11:06:18-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/d37777aee3fdaa69721313560e3d5c627e3a2baa"
-    },
-    {
-      "id": "54da8619477a80f89959f24d9a3c079c0c170033",
-      "type": "commit",
-      "title": "Add Windows recovery kit 04-System-Restore.bat",
-      "timestamp": "2026-12-19T11:06:17-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/54da8619477a80f89959f24d9a3c079c0c170033"
     }
   ],
   "links": [
