@@ -2,8 +2,10 @@
 
 ## Open the dashboard
 
-Extract the whole ZIP and double-click **OPEN-WINDOWS-FIX.bat** in the top folder as your normal user. Keep the console window open. Choose **Diagnose**, leave **Check my computer** selected and click **Open Check my computer**. Read the first suggestion in Notepad. No repair runs on startup.
+Extract the whole ZIP and double-click **OPEN-WINDOWS-FIX.bat** in the top folder as your normal user. Keep the console window open. Choose **Diagnose**, leave **Check my computer** selected and click **Open selected task**. Read the first suggestion in Notepad. No repair runs on startup.
 
+- **Diagnose > Battery, storage and cooling** (O) saves a hardware snapshot. Check storage warnings first. Battery capacity compares full capacity with original design. Thermal zones may be unrelated to CPU temperature. No fan controls are changed.
+- **Diagnose > Memory and test history** (P) saves a RAM inventory and the latest available test result. Choose N to exit. To test, save your work, choose Y in the console and follow Windows restart options. Run the tool again after restarting and check the date. Missing results do not mean a pass.
 - **Diagnose > Crash and update history** reviews 14 days of selected Windows events. Use **Open saved reports** to find the local text files. The report distinguishes missing access from zero matches. It cannot establish that an update caused a failure.
 - **Repair** starts with a Windows integrity scan. Back up personal files before changing settings.
 - **Improve speed** starts with a measurement. Try one change at a time.
