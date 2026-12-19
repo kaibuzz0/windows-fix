@@ -1,10 +1,14 @@
 # Windows repair kit
 
-> **Repair first.** Extract the ZIP and open `RepairKit\START-HERE.bat` normally. Start with 06 and 07 for HP hardware and workload checks, then 02 for Windows integrity. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](Upgrade-and-Recovery.md) and [performance guide](HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
+> **Repair first.** Extract the entire ZIP. Double-click the top-level `START-HERE.bat` normally and press **G**. Read the first suggestion in Notepad. Reopen the same launcher and press **M** for the numbered tools. Inside RepairKit, **J** runs the guided check directly. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](Upgrade-and-Recovery.md) and [performance guide](HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
+
+## Guided report
+
+Reports stay under `%LOCALAPPDATA%\WindowsFix` as Check-*.txt. The check uses five short CPU samples and flags 25% average CPU at idle, under 750 MB available memory or under 10 GB free space as prompts for further review. These thresholds are approximate. Device codes can reflect intentional changes. Unavailable readings are listed separately. A normal disk status does not establish drive health. The check cannot measure fan RPM, prove CoolSense compatibility or detect all damage. Share just the first suggestion and any device error codes if you need help.
 
 ## Check the kit and measure changes
 
-Open START-HERE.bat normally. Choose **I (18)** after extracting the ZIP. This checks the 18 menu targets and parses their inline PowerShell commands without executing them. It cannot verify driver support, file authenticity, CMD behavior or repair success. For an error, record the filename and message before making changes.
+Open START-HERE.bat normally. Choose **I (18)** after extracting the ZIP. This checks the 19 menu targets and parses their inline PowerShell commands without executing them. It cannot verify driver support, file authenticity, CMD behavior or repair success. For an error, record the filename and message before making changes.
 
 Choose **H (17)** and type **B** for an initial measurement after five idle minutes. Keep the same power source, apps and workload, make one change, restart, wait the same time and run **H** then **C**. Repeat C to distinguish a persistent change from background activity. The ten samples take at least 30 seconds. Lower idle CPU or disk queues and more available memory may indicate lighter background work. Check the time for a real task as well. BusyProcess is the busiest sampled process, which may include this tool. No fan or temperature readings are inferred.
 
