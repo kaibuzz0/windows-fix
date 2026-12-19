@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:26:22Z",
-  "source_commit": "35d8b8b90d4be474dec71d2b906164070196d59a",
+  "generated_at": "2026-12-19T17:27:35Z",
+  "source_commit": "902cdb81835fadeb12ba62bee1a4d7a37d899be2",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 80,
+    "tracked_files": 81,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 80,
+    "total_files": 81,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -58,7 +58,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 28
+        "file_count": 29
       },
       {
         "path": "debloat",
@@ -312,6 +312,11 @@
       {
         "path": "RepairKit/24-Service-Help.bat",
         "name": "24-Service-Help.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/25-Undo-Service.bat",
+        "name": "25-Undo-Service.bat",
         "extension": ".bat"
       },
       {
@@ -577,6 +582,62 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "902cdb81835fadeb12ba62bee1a4d7a37d899be2",
+      "type": "commit",
+      "title": "Record and selectively undo service startup changes in RepairKit/README.md",
+      "timestamp": "2026-12-19T11:27:20-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/902cdb81835fadeb12ba62bee1a4d7a37d899be2"
+    },
+    {
+      "id": "b4d97309da1a6396e9453a692d76f771fa8b9861",
+      "type": "commit",
+      "title": "Record and selectively undo service startup changes in README.md",
+      "timestamp": "2026-12-19T11:27:18-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/b4d97309da1a6396e9453a692d76f771fa8b9861"
+    },
+    {
+      "id": "5a6c8a716d1cddc3140e50c82dcd4fe13a64622b",
+      "type": "commit",
+      "title": "Record and selectively undo service startup changes in RepairKit/20-Dashboard.bat",
+      "timestamp": "2026-12-19T11:27:17-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/5a6c8a716d1cddc3140e50c82dcd4fe13a64622b"
+    },
+    {
+      "id": "bbfc183f8a2b5d8d4c0bdad824ea0b931ef3a939",
+      "type": "commit",
+      "title": "Record and selectively undo service startup changes in RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:27:16-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/bbfc183f8a2b5d8d4c0bdad824ea0b931ef3a939"
+    },
+    {
+      "id": "f030409845e2eb55cb26c74aa0c0b8b3ab576f48",
+      "type": "commit",
+      "title": "Record and selectively undo service startup changes in RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:27:14-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/f030409845e2eb55cb26c74aa0c0b8b3ab576f48"
+    },
+    {
+      "id": "d21197e4640bceddbd2bc9a94dcf18a3155cc1f9",
+      "type": "commit",
+      "title": "Record and selectively undo service startup changes in RepairKit/24-Service-Help.bat",
+      "timestamp": "2026-12-19T11:27:13-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/d21197e4640bceddbd2bc9a94dcf18a3155cc1f9"
+    },
+    {
+      "id": "c3bd3e9855263504efd6f76010e1de3ec2592b0d",
+      "type": "commit",
+      "title": "Record and selectively undo service startup changes in RepairKit/09-Service-Recovery.bat",
+      "timestamp": "2026-12-19T11:27:12-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/c3bd3e9855263504efd6f76010e1de3ec2592b0d"
+    },
+    {
+      "id": "54ba22eefe6f999a52fa0a25a7722d75e0bd0fd3",
+      "type": "commit",
+      "title": "Record and selectively undo service startup changes in RepairKit/25-Undo-Service.bat",
+      "timestamp": "2026-12-19T11:27:11-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/54ba22eefe6f999a52fa0a25a7722d75e0bd0fd3"
+    },
+    {
       "id": "35d8b8b90d4be474dec71d2b906164070196d59a",
       "type": "commit",
       "title": "Add guided Windows service repair to RepairKit/README.md",
@@ -589,62 +650,6 @@
       "title": "Add guided Windows service repair to README.md",
       "timestamp": "2026-12-19T11:25:59-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/c74e0e35ae7e692e4f03120830d51c5c00682a4b"
-    },
-    {
-      "id": "179aa2175b74f94e0e62b67dfbf328cdd8043e80",
-      "type": "commit",
-      "title": "Add guided Windows service repair to RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:25:58-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/179aa2175b74f94e0e62b67dfbf328cdd8043e80"
-    },
-    {
-      "id": "4d56e26470b565018b4196c611bc63aaa6ed4607",
-      "type": "commit",
-      "title": "Add guided Windows service repair to RepairKit/18-Check-Kit.bat",
-      "timestamp": "2026-12-19T11:25:56-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/4d56e26470b565018b4196c611bc63aaa6ed4607"
-    },
-    {
-      "id": "6f20d66d434166052ca6c839cb3f240e09bc96d5",
-      "type": "commit",
-      "title": "Add guided Windows service repair to RepairKit/START-HERE.bat",
-      "timestamp": "2026-12-19T11:25:55-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/6f20d66d434166052ca6c839cb3f240e09bc96d5"
-    },
-    {
-      "id": "6b6e409dfcdf22db2221c8121f4bd25f6e325600",
-      "type": "commit",
-      "title": "Add guided Windows service repair to RepairKit/24-Service-Help.bat",
-      "timestamp": "2026-12-19T11:25:53-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/6b6e409dfcdf22db2221c8121f4bd25f6e325600"
-    },
-    {
-      "id": "de39596440e89304195c1b62117ee2e62aa42da6",
-      "type": "commit",
-      "title": "Add hardware and memory diagnostics to RepairKit/README.md",
-      "timestamp": "2026-12-19T11:24:49-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/de39596440e89304195c1b62117ee2e62aa42da6"
-    },
-    {
-      "id": "7f9c0cd702077f7c3b6e19f65a5923f654d9333e",
-      "type": "commit",
-      "title": "Add hardware and memory diagnostics to README.md",
-      "timestamp": "2026-12-19T11:24:47-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/7f9c0cd702077f7c3b6e19f65a5923f654d9333e"
-    },
-    {
-      "id": "dd8c1117de20fdccfc1417c42dee4f8e0d977964",
-      "type": "commit",
-      "title": "Add hardware and memory diagnostics to RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:24:46-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/dd8c1117de20fdccfc1417c42dee4f8e0d977964"
-    },
-    {
-      "id": "985054b693d5fa23fe6a58460207289540c398c4",
-      "type": "commit",
-      "title": "Add hardware and memory diagnostics to RepairKit/18-Check-Kit.bat",
-      "timestamp": "2026-12-19T11:24:44-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/985054b693d5fa23fe6a58460207289540c398c4"
     }
   ],
   "links": [
