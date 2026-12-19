@@ -1,5 +1,16 @@
 # Windows repair kit
 
+## If someone may be connected now
+
+Unplug Ethernet and USB tethering. Turn off Wi-Fi and cellular connections. Use another trusted device to change important passwords, sign out other sessions and enable multifactor authentication. If this PC is managed, contact IT. Windows 8 and 8.1 no longer receive regular security updates. Keep them offline for sensitive work and move to a supported system.
+
+Open **OPEN-WINDOWS-FIX.bat > Security** on a trusted installation. These tools cannot establish that a compromised system is clean. If access is confirmed, use trusted recovery media to reinstall a supported OS before trusting the PC again.
+
+- **Disconnect help (36)** opens Network Connections. Disable each active connection yourself. The button alone does not disconnect you.
+- **Inbound shield (35)** shows effective settings first. On a personal PC with Windows Firewall, type SHIELD locally to enable it and block unsolicited inbound connections even where ordinary allow rules exist. This persists on all profiles. It does not stop outgoing traffic, remove malware or guarantee termination of existing sessions. File sharing, network printing and remote support may stop working. Review previous values in HKLM\SOFTWARE\WindowsFix\FirewallHistory. After recovery, use Windows Firewall > Turn Windows Firewall on or off to review the block-all checkbox for each relevant profile. Keep the firewall enabled. Never relax existing restrictions for convenience.
+- **Review remote access (38)** opens system properties for manual changes. Disable unused Remote Desktop and Remote Assistance. Separately review installed remote support software with a trusted technician.
+- **Defender full scan (37)** shows installed protection status when supported. Type SCAN to use existing definitions. Antivirus may quarantine threats. Use your active antivirus if Defender commands are unavailable. An old signature date limits confidence.
+
 ## Open the dashboard
 
 Extract the whole ZIP and double-click **OPEN-WINDOWS-FIX.bat** in the top folder as your normal user. Keep the console window open. Choose **Diagnose**, leave **Check my computer** selected and click **Open selected task**. Read the first suggestion in Notepad. No repair runs on startup.
@@ -10,7 +21,7 @@ Extract the whole ZIP and double-click **OPEN-WINDOWS-FIX.bat** in the top folde
 - **Diagnose > Memory and test history** (P) saves a RAM inventory and the latest available test result. Choose N to exit. To test, save your work, choose Y in the console and follow Windows restart options. Run the tool again after restarting and check the date. Missing results do not mean a pass.
 - **Diagnose > Crash and update history** reviews 14 days of selected Windows events. Use **Open saved reports** to find the local text files. The report distinguishes missing access from zero matches. It cannot establish that an update caused a failure.
 - **Repair > Windows Update check** reviews restart status, the Windows internet indicator, free space, service settings and up to 25 recent local update events. It reports error codes and marks older attempts for the same update ID. Missing history cannot establish success. The report does not verify server access, search for updates, clear caches or install software. Choose N to exit or Y to open Windows Update, where Windows may check automatically. For ongoing errors use the [Microsoft troubleshooter](https://support.microsoft.com/en-us/windows/experience/windows-update-troubleshooter).
-- In the **RepairKit keyboard menu**, press M then two digits without Enter to choose any tool from 01 to 34. For example, M then 3 then 3 opens the update check. X cancels at either digit.
+- In the **RepairKit keyboard menu**, press M then two digits without Enter to choose any tool from 01 to 38. For example, M then 3 then 3 opens the update check. X cancels at either digit.
 - **Repair > Service dependencies** (Z in RepairKit) shows what a service needs and what may stop working if it is disabled. Pick 1 for updates, 2 for Wi-Fi, 3 for audio, 4 for printing, 5 for Bluetooth or 6 for Xbox. You can also search by part of a name. The viewer follows direct and indirect Windows service links, up to 150 per direction per starting service. It saves a local Services-*.txt report. Missing links cannot prove that no app needs the service. For OneDrive use Improve speed > Startup suggestions.
 - **Repair > Undo service change** (R inside RepairKit) restores one previously disabled startup setting. Choose a number, then type UNDO only if you want that feature disabled again. Enter cancels. This does not stop running services. Effects may appear after a restart.
 - Tools 09 and 24 now save the latest Disabled-to-Manual change per service under `HKLM\SOFTWARE\WindowsFix\ServiceUndo` before changing it. Pending entries are ineligible until verified. Undo requires the same Windows build and current Manual mode. It cannot detect a later change back to Manual. Review the UTC timestamp. Earlier repairs, service restarts, unrelated settings and upgrades are outside this undo history.
@@ -24,7 +35,7 @@ Extract the whole ZIP and double-click **OPEN-WINDOWS-FIX.bat** in the top folde
 - **Improve speed** starts with a measurement. Try one change at a time.
 - **Upgrade** starts with identifying the PC. Check OS support separately. Driver exports and inventories do not replace a backup.
 
-Tasks open in separate windows. Finish one before starting another. Administrator prompts are expected for 02, 03, 09, 13, 24 and 25. If the dashboard cannot load, use the keyboard menu below.
+Tasks open in separate windows. Finish one before starting another. Administrator prompts are expected for 02, 03, 09, 13, 24, 25, 35 and 37. If the dashboard cannot load, use the keyboard menu below.
 
 > **Keyboard menu.** Extract the entire ZIP. Double-click the top-level `START-HERE.bat` normally and press **G**. Read the first suggestion in Notepad. Reopen the same launcher and press **M** for the numbered tools. Inside RepairKit, **J** runs the guided check directly. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](Upgrade-and-Recovery.md) and [performance guide](HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
 
