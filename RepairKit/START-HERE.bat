@@ -36,7 +36,7 @@ echo V    29 App dependencies
 echo W    30 Reduced motion and undo
 echo Y    31 System health summary
 echo Z    32 Service dependencies
-echo M    Enter a two-digit tool number, including 33 Windows Update check
+echo M    Enter a two-digit tool number, 33 Windows Update check or 34 Connection check
 choice.exe /C 123456789ABCDEFGHIJKNOPQRSTUVWYZMX /N /M "Shortcut, M for number, or X to exit: "
 set "pick=%errorlevel%"
 if "%pick%"=="33" goto number
@@ -53,10 +53,10 @@ if %units% LSS 0 exit /b 0
 if %units% GTR 9 exit /b 0
 set /a "pick=tens*10+units"
 if %pick% LSS 1 goto invalid
-if %pick% GTR 33 goto invalid
+if %pick% GTR 34 goto invalid
 goto dispatch
 :invalid
-echo Choose a number from 01 to 33.
+echo Choose a number from 01 to 34.
 pause
 exit /b 1
 :dispatch
@@ -94,6 +94,7 @@ if "%pick%"=="30" set "task=30-Visual-Profile.bat"
 if "%pick%"=="31" set "task=31-Health.bat"
 if "%pick%"=="32" set "task=32-Service-Map.bat"
 if "%pick%"=="33" set "task=33-Update-Check.bat"
+if "%pick%"=="34" set "task=34-Connection.bat"
 if not defined task exit /b 0
 set "kitfile=%~dp0%task%"
 if not exist "%kitfile%" (
