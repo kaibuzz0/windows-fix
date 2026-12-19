@@ -1,4 +1,32 @@
 @echo off
+setlocal EnableExtensions DisableDelayedExpansion
+echo WINDOWS FIX - open normally, without administrator rights
+echo G - Guide me. Check my computer and explain the next step.
+echo M - Repair and performance menu. Choose this for numbered tools.
+echo L - Legacy optimization menu. Skip during recovery.
+echo X - Exit
+"%SystemRoot%\System32\choice.exe" /C GMLX /N /M "Press G if unsure: "
+set "answer=%errorlevel%"
+if "%answer%"=="3" goto legacyMenu
+if "%answer%"=="1" goto guide
+if "%answer%"=="2" goto repairMenu
+exit /b 0
+:guide
+if not exist "%~dp0RepairKit\19-Guide-Me.bat" goto incomplete
+"%~dp0RepairKit\19-Guide-Me.bat"
+exit /b
+:repairMenu
+if not exist "%~dp0RepairKit\START-HERE.bat" goto incomplete
+"%~dp0RepairKit\START-HERE.bat"
+exit /b
+:incomplete
+echo Extract the entire ZIP before running this launcher.
+pause
+exit /b 1
+:legacyMenu
+endlocal
+cd /d "%~dp0" || exit /b 1
+@echo off
 title Windows Ultimate Fix Suite - Main Launcher
 color 0A
 cls
