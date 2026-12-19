@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:10:03Z",
-  "source_commit": "aa750478d793d737783c2920469d8b4eeec6e126",
+  "generated_at": "2026-12-19T17:13:25Z",
+  "source_commit": "9da2b4d27fbadfaed40c7e5e64a50f44b494b648",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 58,
+    "tracked_files": 64,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 58,
+    "total_files": 64,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -57,7 +57,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 7
+        "file_count": 13
       },
       {
         "path": "debloat",
@@ -217,6 +217,36 @@
         "path": "RepairKit/06-HP-Envy-Check.bat",
         "name": "06-HP-Envy-Check.bat",
         "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/07-Fan-and-Load.bat",
+        "name": "07-Fan-and-Load.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/08-Balanced-Power.bat",
+        "name": "08-Balanced-Power.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/09-Service-Recovery.bat",
+        "name": "09-Service-Recovery.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/10-Startup-Review.bat",
+        "name": "10-Startup-Review.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/11-App-Review.bat",
+        "name": "11-App-Review.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/HP-Performance.md",
+        "name": "HP-Performance.md",
+        "extension": ".md"
       },
       {
         "path": "RepairKit/README.md",
@@ -466,6 +496,48 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "9da2b4d27fbadfaed40c7e5e64a50f44b494b648",
+      "type": "commit",
+      "title": "Add HP-Performance.md for targeted HP performance recovery",
+      "timestamp": "2026-12-19T11:13:10-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/9da2b4d27fbadfaed40c7e5e64a50f44b494b648"
+    },
+    {
+      "id": "6cc5a16b5092d9aac19919522bc2a25a3e383c12",
+      "type": "commit",
+      "title": "Add 11-App-Review.bat for targeted HP performance recovery",
+      "timestamp": "2026-12-19T11:13:09-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/6cc5a16b5092d9aac19919522bc2a25a3e383c12"
+    },
+    {
+      "id": "be99fc8d9844f0e3e854ab527b9adfaf52b0522b",
+      "type": "commit",
+      "title": "Add 10-Startup-Review.bat for targeted HP performance recovery",
+      "timestamp": "2026-12-19T11:13:08-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/be99fc8d9844f0e3e854ab527b9adfaf52b0522b"
+    },
+    {
+      "id": "050b3d494b0e351806934756173fe9cb21be7869",
+      "type": "commit",
+      "title": "Add 09-Service-Recovery.bat for targeted HP performance recovery",
+      "timestamp": "2026-12-19T11:13:07-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/050b3d494b0e351806934756173fe9cb21be7869"
+    },
+    {
+      "id": "44d21a7547db56f025cc2b51cf2e3148a737fc86",
+      "type": "commit",
+      "title": "Add 08-Balanced-Power.bat for targeted HP performance recovery",
+      "timestamp": "2026-12-19T11:13:06-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/44d21a7547db56f025cc2b51cf2e3148a737fc86"
+    },
+    {
+      "id": "53f3e225908179e8d42acc619f79b433c33dd089",
+      "type": "commit",
+      "title": "Add 07-Fan-and-Load.bat for targeted HP performance recovery",
+      "timestamp": "2026-12-19T11:13:05-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/53f3e225908179e8d42acc619f79b433c33dd089"
+    },
+    {
       "id": "aa750478d793d737783c2920469d8b4eeec6e126",
       "type": "commit",
       "title": "Check HP ENVY product number and report device errors without serial numbers",
@@ -492,48 +564,6 @@
       "title": "Add Windows recovery kit 04-System-Restore.bat",
       "timestamp": "2026-12-19T11:06:17-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/54da8619477a80f89959f24d9a3c079c0c170033"
-    },
-    {
-      "id": "e6e3a3ac2dd776358b4fc0d629a65acde024af35",
-      "type": "commit",
-      "title": "Add Windows recovery kit 03-Repair-Windows.bat",
-      "timestamp": "2026-12-19T11:06:16-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/e6e3a3ac2dd776358b4fc0d629a65acde024af35"
-    },
-    {
-      "id": "6115de1477dcb521006cf137d773a4b15f307064",
-      "type": "commit",
-      "title": "Add Windows recovery kit 02-Check-Windows.bat",
-      "timestamp": "2026-12-19T11:06:15-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/6115de1477dcb521006cf137d773a4b15f307064"
-    },
-    {
-      "id": "6d86ff3ee8823d896a50af8a3df91cbffc3880a8",
-      "type": "commit",
-      "title": "Add Windows recovery kit 01-PC-Model.bat",
-      "timestamp": "2026-12-19T11:06:13-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/6d86ff3ee8823d896a50af8a3df91cbffc3880a8"
-    },
-    {
-      "id": "1d467bb6f36788069b8443b9b681c9525c9f94d7",
-      "type": "commit",
-      "title": "Command site: enable repository Explorer snapshots",
-      "timestamp": "2026-08-16T19:17:45-05:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/1d467bb6f36788069b8443b9b681c9525c9f94d7"
-    },
-    {
-      "id": "0c7514df1f317249a6ebd8f4a75a8f4efd7e1770",
-      "type": "commit",
-      "title": "Connect repository to GitHub Command Site",
-      "timestamp": "2026-08-16T18:57:38-05:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/0c7514df1f317249a6ebd8f4a75a8f4efd7e1770"
-    },
-    {
-      "id": "13803269ba448bdd220699da165d1d22f45b3504",
-      "type": "commit",
-      "title": "v3.0: Security overhaul with safety features",
-      "timestamp": "2026-07-23T19:25:55-05:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/13803269ba448bdd220699da165d1d22f45b3504"
     }
   ],
   "links": [
