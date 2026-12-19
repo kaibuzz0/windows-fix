@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:36:38Z",
-  "source_commit": "322f3381578a478220d0984c5b26c81fddef67ee",
+  "generated_at": "2026-12-19T17:37:55Z",
+  "source_commit": "3c06fdbf5cf2a9e47e7a65f936bc7922a8dec6c0",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 89,
+    "tracked_files": 90,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 89,
+    "total_files": 90,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -58,7 +58,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 37
+        "file_count": 38
       },
       {
         "path": "debloat",
@@ -360,6 +360,11 @@
         "extension": ".bat"
       },
       {
+        "path": "RepairKit/34-Connection.bat",
+        "name": "34-Connection.bat",
+        "extension": ".bat"
+      },
+      {
         "path": "RepairKit/HP-Performance.md",
         "name": "HP-Performance.md",
         "extension": ".md"
@@ -622,6 +627,48 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "3c06fdbf5cf2a9e47e7a65f936bc7922a8dec6c0",
+      "type": "commit",
+      "title": "Add local Windows connectivity checks to RepairKit/README.md",
+      "timestamp": "2026-12-19T11:37:34-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/3c06fdbf5cf2a9e47e7a65f936bc7922a8dec6c0"
+    },
+    {
+      "id": "56a6f778e051abc4c7a3f3900005f982efa80bd8",
+      "type": "commit",
+      "title": "Add local Windows connectivity checks to README.md",
+      "timestamp": "2026-12-19T11:37:33-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/56a6f778e051abc4c7a3f3900005f982efa80bd8"
+    },
+    {
+      "id": "082a5c90027bff2295fa0c76a7394202ac3fc103",
+      "type": "commit",
+      "title": "Add local Windows connectivity checks to RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:37:32-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/082a5c90027bff2295fa0c76a7394202ac3fc103"
+    },
+    {
+      "id": "a1423cb785e23c9cc86a2cf58bfb6fd87be37cc8",
+      "type": "commit",
+      "title": "Add local Windows connectivity checks to RepairKit/20-Dashboard.bat",
+      "timestamp": "2026-12-19T11:37:30-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/a1423cb785e23c9cc86a2cf58bfb6fd87be37cc8"
+    },
+    {
+      "id": "197da9dd60d9c4e94776ca47ba6207ae9fb99b39",
+      "type": "commit",
+      "title": "Add local Windows connectivity checks to RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:37:29-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/197da9dd60d9c4e94776ca47ba6207ae9fb99b39"
+    },
+    {
+      "id": "440d84c2370564bebabf19b1cc65415da7122bc0",
+      "type": "commit",
+      "title": "Add local Windows connectivity checks to RepairKit/34-Connection.bat",
+      "timestamp": "2026-12-19T11:37:27-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/440d84c2370564bebabf19b1cc65415da7122bc0"
+    },
+    {
       "id": "322f3381578a478220d0984c5b26c81fddef67ee",
       "type": "commit",
       "title": "Add Windows Update diagnosis and numeric tool selection in RepairKit/README.md",
@@ -648,48 +695,6 @@
       "title": "Add Windows Update diagnosis and numeric tool selection in RepairKit/20-Dashboard.bat",
       "timestamp": "2026-12-19T11:36:12-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/8e38e673a4261f0170ad18f1e622c775478e1dc8"
-    },
-    {
-      "id": "077855722b1f1075596f8c6005ef0eeef9e20f5f",
-      "type": "commit",
-      "title": "Add Windows Update diagnosis and numeric tool selection in RepairKit/START-HERE.bat",
-      "timestamp": "2026-12-19T11:36:11-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/077855722b1f1075596f8c6005ef0eeef9e20f5f"
-    },
-    {
-      "id": "95e5f234ad08f895d7a49c91947c9229e8bd7bcb",
-      "type": "commit",
-      "title": "Add Windows Update diagnosis and numeric tool selection in RepairKit/33-Update-Check.bat",
-      "timestamp": "2026-12-19T11:36:09-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/95e5f234ad08f895d7a49c91947c9229e8bd7bcb"
-    },
-    {
-      "id": "61cd5380c602efc4d3b9e04bdc862514c08aeeac",
-      "type": "commit",
-      "title": "Integrate read-only Windows service dependency viewer in RepairKit/README.md",
-      "timestamp": "2026-12-19T11:34:30-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/61cd5380c602efc4d3b9e04bdc862514c08aeeac"
-    },
-    {
-      "id": "7b30841fe7bd10cbdfe6702242694bc6e1021c9b",
-      "type": "commit",
-      "title": "Integrate read-only Windows service dependency viewer in README.md",
-      "timestamp": "2026-12-19T11:34:29-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/7b30841fe7bd10cbdfe6702242694bc6e1021c9b"
-    },
-    {
-      "id": "4ab94bf7550ab1a24916d73bca3617e83f6d90b9",
-      "type": "commit",
-      "title": "Integrate read-only Windows service dependency viewer in RepairKit/18-Check-Kit.bat",
-      "timestamp": "2026-12-19T11:34:28-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/4ab94bf7550ab1a24916d73bca3617e83f6d90b9"
-    },
-    {
-      "id": "fa99800f9cb4c1646fe8921af8e355786c7d54bb",
-      "type": "commit",
-      "title": "Integrate read-only Windows service dependency viewer in RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:34:26-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/fa99800f9cb4c1646fe8921af8e355786c7d54bb"
     }
   ],
   "links": [
