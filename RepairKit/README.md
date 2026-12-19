@@ -1,5 +1,7 @@
 # Windows repair kit
 
+> **Repair first.** Extract the ZIP and open `RepairKit\START-HERE.bat` normally. Start with 06 and 07 for HP hardware and workload checks, then 02 for Windows integrity. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](Upgrade-and-Recovery.md) and [performance guide](HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
+
 For bootable Windows 8, 8.1, 10 and 11 desktops with Windows PowerShell. English prompts. The recovery shortcut is for Windows 11 only. Scripts are independent. Extract the ZIP first. Skip the repository's debloat and optimization steps for recovery.
 
 1. Double-click **01-PC-Model.bat**. Note the manufacturer, model, Windows edition and build. No serial number needed.
