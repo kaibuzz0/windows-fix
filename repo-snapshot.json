@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:33:30Z",
-  "source_commit": "dedec441a5319b9b715579dcabd007ff9fe1e1ca",
+  "generated_at": "2026-12-19T17:34:45Z",
+  "source_commit": "61cd5380c602efc4d3b9e04bdc862514c08aeeac",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 87,
+    "tracked_files": 88,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 87,
+    "total_files": 88,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -58,7 +58,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 35
+        "file_count": 36
       },
       {
         "path": "debloat",
@@ -350,6 +350,11 @@
         "extension": ".bat"
       },
       {
+        "path": "RepairKit/32-Service-Map.bat",
+        "name": "32-Service-Map.bat",
+        "extension": ".bat"
+      },
+      {
         "path": "RepairKit/HP-Performance.md",
         "name": "HP-Performance.md",
         "extension": ".md"
@@ -612,6 +617,48 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "61cd5380c602efc4d3b9e04bdc862514c08aeeac",
+      "type": "commit",
+      "title": "Integrate read-only Windows service dependency viewer in RepairKit/README.md",
+      "timestamp": "2026-12-19T11:34:30-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/61cd5380c602efc4d3b9e04bdc862514c08aeeac"
+    },
+    {
+      "id": "7b30841fe7bd10cbdfe6702242694bc6e1021c9b",
+      "type": "commit",
+      "title": "Integrate read-only Windows service dependency viewer in README.md",
+      "timestamp": "2026-12-19T11:34:29-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/7b30841fe7bd10cbdfe6702242694bc6e1021c9b"
+    },
+    {
+      "id": "4ab94bf7550ab1a24916d73bca3617e83f6d90b9",
+      "type": "commit",
+      "title": "Integrate read-only Windows service dependency viewer in RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:34:28-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/4ab94bf7550ab1a24916d73bca3617e83f6d90b9"
+    },
+    {
+      "id": "fa99800f9cb4c1646fe8921af8e355786c7d54bb",
+      "type": "commit",
+      "title": "Integrate read-only Windows service dependency viewer in RepairKit/20-Dashboard.bat",
+      "timestamp": "2026-12-19T11:34:26-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/fa99800f9cb4c1646fe8921af8e355786c7d54bb"
+    },
+    {
+      "id": "7780b2bf8840c3091abaadc3eca1ac06763acd49",
+      "type": "commit",
+      "title": "Integrate read-only Windows service dependency viewer in RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:34:25-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/7780b2bf8840c3091abaadc3eca1ac06763acd49"
+    },
+    {
+      "id": "887d1a7728bdbe9eb80bbc9f7ac458ef6176b8b5",
+      "type": "commit",
+      "title": "Integrate read-only Windows service dependency viewer in RepairKit/32-Service-Map.bat",
+      "timestamp": "2026-12-19T11:34:23-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/887d1a7728bdbe9eb80bbc9f7ac458ef6176b8b5"
+    },
+    {
       "id": "dedec441a5319b9b715579dcabd007ff9fe1e1ca",
       "type": "commit",
       "title": "Integrate health summary and validate dashboard entries in RepairKit/README.md",
@@ -638,48 +685,6 @@
       "title": "Integrate health summary and validate dashboard entries in RepairKit/20-Dashboard.bat",
       "timestamp": "2026-12-19T11:33:10-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/7209745ae06cae9a83d49058c974df3606eb3269"
-    },
-    {
-      "id": "644ad87e5da6c74865d0e47b7d4a7c7a2015bb94",
-      "type": "commit",
-      "title": "Integrate health summary and validate dashboard entries in RepairKit/START-HERE.bat",
-      "timestamp": "2026-12-19T11:33:09-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/644ad87e5da6c74865d0e47b7d4a7c7a2015bb94"
-    },
-    {
-      "id": "3966fd5775b4a20e1e544e2d8f4fea96ba652296",
-      "type": "commit",
-      "title": "Integrate health summary and validate dashboard entries in RepairKit/31-Health.bat",
-      "timestamp": "2026-12-19T11:33:08-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/3966fd5775b4a20e1e544e2d8f4fea96ba652296"
-    },
-    {
-      "id": "d95e0320bd27d3a356093b2cfbc0afa3a68866eb",
-      "type": "commit",
-      "title": "Add reversible per-user motion preferences to RepairKit/README.md",
-      "timestamp": "2026-12-19T11:31:11-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/d95e0320bd27d3a356093b2cfbc0afa3a68866eb"
-    },
-    {
-      "id": "d3ba5a7064a25eb32798ea7320c590a4353fe217",
-      "type": "commit",
-      "title": "Add reversible per-user motion preferences to README.md",
-      "timestamp": "2026-12-19T11:31:10-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/d3ba5a7064a25eb32798ea7320c590a4353fe217"
-    },
-    {
-      "id": "4e0b634993e5b129915fcde588cfe7a436c3a3ef",
-      "type": "commit",
-      "title": "Add reversible per-user motion preferences to RepairKit/20-Dashboard.bat",
-      "timestamp": "2026-12-19T11:31:08-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/4e0b634993e5b129915fcde588cfe7a436c3a3ef"
-    },
-    {
-      "id": "54b1fbaa9d84bead21fa9e61482dfe39d53b5eed",
-      "type": "commit",
-      "title": "Add reversible per-user motion preferences to RepairKit/18-Check-Kit.bat",
-      "timestamp": "2026-12-19T11:31:07-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/54b1fbaa9d84bead21fa9e61482dfe39d53b5eed"
     }
   ],
   "links": [
