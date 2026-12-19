@@ -1,5 +1,7 @@
 # Windows Ultimate Fix Suite v3.0
 
+> **Repair first.** Extract the ZIP and open `RepairKit\START-HERE.bat` normally. Start with 06 and 07 for HP hardware and workload checks, then 02 for Windows integrity. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](RepairKit/Upgrade-and-Recovery.md) and [performance guide](RepairKit/HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
+
 **The complete Windows optimization, debloating, and repair system**
 
 Transform any Windows PC from slow, bloated, and annoying → fast, clean, and efficient.
