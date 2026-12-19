@@ -1,6 +1,16 @@
 # Windows repair kit
 
-> **Repair first.** Extract the entire ZIP. Double-click the top-level `START-HERE.bat` normally and press **G**. Read the first suggestion in Notepad. Reopen the same launcher and press **M** for the numbered tools. Inside RepairKit, **J** runs the guided check directly. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](Upgrade-and-Recovery.md) and [performance guide](HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
+## Open the dashboard
+
+Extract the whole ZIP and double-click **OPEN-WINDOWS-FIX.bat** in the top folder as your normal user. Keep the console window open. Choose **Diagnose**, leave **Check my computer** selected and click **Open Check my computer**. Read the first suggestion in Notepad. No repair runs on startup.
+
+- **Repair** starts with a Windows integrity scan. Back up personal files before changing settings.
+- **Improve speed** starts with a measurement. Try one change at a time.
+- **Upgrade** starts with identifying the PC. Check OS support separately. Driver exports and inventories do not replace a backup.
+
+Tasks open in separate windows. Finish one before starting another. Administrator prompts are expected for 02, 03, 09 and 13. If the dashboard cannot load, use the keyboard menu below.
+
+> **Keyboard menu.** Extract the entire ZIP. Double-click the top-level `START-HERE.bat` normally and press **G**. Read the first suggestion in Notepad. Reopen the same launcher and press **M** for the numbered tools. Inside RepairKit, **J** runs the guided check directly. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](Upgrade-and-Recovery.md) and [performance guide](HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
 
 ## Guided report
 
@@ -8,7 +18,7 @@ Reports stay under `%LOCALAPPDATA%\WindowsFix` as Check-*.txt. The check uses fi
 
 ## Check the kit and measure changes
 
-Open START-HERE.bat normally. Choose **I (18)** after extracting the ZIP. This checks the 19 menu targets and parses their inline PowerShell commands without executing them. It cannot verify driver support, file authenticity, CMD behavior or repair success. For an error, record the filename and message before making changes.
+Open START-HERE.bat normally. Choose **I (18)** after extracting the ZIP. This checks the 20 menu targets and parses their inline PowerShell commands without executing them. It cannot verify driver support, file authenticity, CMD behavior or repair success. For an error, record the filename and message before making changes.
 
 Choose **H (17)** and type **B** for an initial measurement after five idle minutes. Keep the same power source, apps and workload, make one change, restart, wait the same time and run **H** then **C**. Repeat C to distinguish a persistent change from background activity. The ten samples take at least 30 seconds. Lower idle CPU or disk queues and more available memory may indicate lighter background work. Check the time for a real task as well. BusyProcess is the busiest sampled process, which may include this tool. No fan or temperature readings are inferred.
 
