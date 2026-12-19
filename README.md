@@ -1,6 +1,16 @@
 # Windows Ultimate Fix Suite v3.0
 
-> **Repair first.** Extract the entire ZIP. Double-click the top-level `START-HERE.bat` normally and press **G**. Read the first suggestion in Notepad. Reopen the same launcher and press **M** for the numbered tools. Inside RepairKit, **J** runs the guided check directly. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](RepairKit/Upgrade-and-Recovery.md) and [performance guide](RepairKit/HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
+## Open the dashboard
+
+Extract the whole ZIP and double-click **OPEN-WINDOWS-FIX.bat** in the top folder as your normal user. Keep the console window open. Choose **Diagnose**, leave **Check my computer** selected and click **Open Check my computer**. Read the first suggestion in Notepad. No repair runs on startup.
+
+- **Repair** starts with a Windows integrity scan. Back up personal files before changing settings.
+- **Improve speed** starts with a measurement. Try one change at a time.
+- **Upgrade** starts with identifying the PC. Check OS support separately. Driver exports and inventories do not replace a backup.
+
+Tasks open in separate windows. Finish one before starting another. Administrator prompts are expected for 02, 03, 09 and 13. If the dashboard cannot load, use the keyboard menu below.
+
+> **Keyboard menu.** Extract the entire ZIP. Double-click the top-level `START-HERE.bat` normally and press **G**. Read the first suggestion in Notepad. Reopen the same launcher and press **M** for the numbered tools. Inside RepairKit, **J** runs the guided check directly. Skip the legacy debloat steps during recovery. See the [upgrade and recovery guide](RepairKit/Upgrade-and-Recovery.md) and [performance guide](RepairKit/HP-Performance.md). Tools 12 and 13 preserve configuration information and eligible driver packages only. Back up your personal files separately.
 
 **The complete Windows optimization, debloating, and repair system**
 
