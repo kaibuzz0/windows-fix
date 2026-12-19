@@ -1,0 +1,16 @@
+# Windows repair kit
+
+For bootable Windows 8, 8.1, 10 and 11 desktops with Windows PowerShell. English prompts. The recovery shortcut is for Windows 11 only. Scripts are independent. Extract the ZIP first. Skip the repository's debloat and optimization steps for recovery.
+
+1. Double-click **01-PC-Model.bat**. Note the manufacturer, model, Windows edition and build. No serial number needed.
+2. Right-click **02-Check-Windows.bat** and choose **Run as administrator**. Read both summaries. If both are clean and the problem persists, record the symptom and any error code.
+3. For corruption, back up personal files, plug in, connect to the internet and run **03-Repair-Windows.bat** as administrator. Confirm with Y. Leave it running even if progress pauses. DISM may use Windows Update. SFC follows successful image repair. Restart manually and repeat step 2. If DISM cannot find source files, save the code and obtain matching Windows installation media before attempting a source repair. Older releases may lack online repair sources.
+4. Optional alternatives below. Do not run every file in sequence. Save your BitLocker recovery key privately before recovery. If the drive is failing or repeatedly disconnecting, prioritize data recovery before scans or repairs.
+
+**04-System-Restore.bat** opens the wizard for a known good restore point, if one exists. Review affected programs. Cancel to leave things unchanged.
+
+**05-Windows-11-Recovery.bat** opens Settings. On supported Windows 11 systems, **Fix problems using Windows Update > Reinstall now** reinstalls the current version while keeping apps, files and settings. If missing, stop and check your build and management policy. Reset PC can remove apps even with Keep my files.
+
+These tools do not restore manufacturer software, reverse every tweak, or recreate factory settings. If Windows cannot start, use Windows Recovery Environment > Troubleshoot > Advanced options > Startup Repair instead of running these scripts there.
+
+[Microsoft system file repair](https://support.microsoft.com/en-us/windows/experience/backup-recovery/using-system-file-checker-in-windows) | [Windows 11 repair reinstall](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/fix-issues-by-reinstalling-the-current-version-of-windows)
