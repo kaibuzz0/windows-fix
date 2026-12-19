@@ -4,20 +4,6 @@ cd /d "%SystemRoot%\System32" || exit /b 1
 set "PATH=%SystemRoot%\System32;%SystemRoot%;%SystemRoot%\System32\WindowsPowerShell\v1.0"
 echo WINDOWS FIX - choose one task. Reopen this menu for the next task.
 echo A star means administrator rights are required. Approve only trusted scripts.
-echo O    22 Battery, storage and cooling
-echo S    26 Boot history and comparison
-echo U    28 Storage usage
-echo Z    32 Service dependencies
-echo Y    31 System health summary
-echo W    30 Reduced motion and undo
-echo V    29 App dependencies
-echo T    27 Startup suggestions
-echo R  * 25 Undo service change
-echo Q  * 24 Fix updates, Wi-Fi, sound, printing or Bluetooth
-echo P    23 Memory and test history
-echo N    21 Crash and update history
-echo K    20 Open graphical dashboard
-echo J    19 GUIDE ME - start here if unsure. No repairs.
 echo 1    01 PC Model
 echo 2  * 02 Check Windows
 echo 3  * 03 Repair Windows
@@ -36,8 +22,44 @@ echo F    15 Quiet Profile
 echo G    16 Performance Tools
 echo H    17 Measure and compare performance
 echo I    18 Check kit files and syntax
-choice.exe /C 123456789ABCDEFGHIJKNOPQRSTUVWYZX /N /M "Select a key or X to exit: "
+echo J    19 GUIDE ME - start here if unsure. No repairs.
+echo K    20 Open graphical dashboard
+echo N    21 Crash and update history
+echo O    22 Battery, storage and cooling
+echo P    23 Memory and test history
+echo Q  * 24 Fix updates, Wi-Fi, sound, printing or Bluetooth
+echo R  * 25 Undo service change
+echo S    26 Boot history and comparison
+echo T    27 Startup suggestions
+echo U    28 Storage usage
+echo V    29 App dependencies
+echo W    30 Reduced motion and undo
+echo Y    31 System health summary
+echo Z    32 Service dependencies
+echo M    Enter a two-digit tool number, including 33 Windows Update check
+choice.exe /C 123456789ABCDEFGHIJKNOPQRSTUVWYZMX /N /M "Shortcut, M for number, or X to exit: "
 set "pick=%errorlevel%"
+if "%pick%"=="33" goto number
+if %pick% GTR 32 exit /b 0
+goto dispatch
+:number
+choice.exe /C 0123456789X /N /M "First digit or X to cancel: "
+set /a "tens=%errorlevel%-1"
+if %tens% LSS 0 exit /b 0
+if %tens% GTR 9 exit /b 0
+choice.exe /C 0123456789X /N /M "Second digit or X to cancel: "
+set /a "units=%errorlevel%-1"
+if %units% LSS 0 exit /b 0
+if %units% GTR 9 exit /b 0
+set /a "pick=tens*10+units"
+if %pick% LSS 1 goto invalid
+if %pick% GTR 33 goto invalid
+goto dispatch
+:invalid
+echo Choose a number from 01 to 33.
+pause
+exit /b 1
+:dispatch
 set "task="
 if "%pick%"=="1" set "task=01-PC-Model.bat"
 if "%pick%"=="2" set "task=02-Check-Windows.bat"
@@ -71,6 +93,7 @@ if "%pick%"=="29" set "task=29-App-Dependencies.bat"
 if "%pick%"=="30" set "task=30-Visual-Profile.bat"
 if "%pick%"=="31" set "task=31-Health.bat"
 if "%pick%"=="32" set "task=32-Service-Map.bat"
+if "%pick%"=="33" set "task=33-Update-Check.bat"
 if not defined task exit /b 0
 set "kitfile=%~dp0%task%"
 if not exist "%kitfile%" (
