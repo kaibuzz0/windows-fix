@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:17:25Z",
-  "source_commit": "0f1a6777f22f966e9837bfdf39e35443a4af42cf",
+  "generated_at": "2026-12-19T17:21:01Z",
+  "source_commit": "46ba50d7bd34a68dd74955f2d36f6fef94f0114c",
   "repo": {
     "id": "windows-fix",
     "full_name": "kaibuzz0/windows-fix",
@@ -9,14 +9,14 @@
     "default_branch": "main"
   },
   "stats": {
-    "tracked_files": 73,
+    "tracked_files": 74,
     "python_files": 0,
     "javascript_typescript_files": 0,
     "workflow_files": 1,
     "test_files": 0
   },
   "repository_tree": {
-    "total_files": 73,
+    "total_files": 74,
     "total_directories": 20,
     "files_truncated": false,
     "directories_truncated": false,
@@ -57,7 +57,7 @@
         "path": "RepairKit",
         "name": "RepairKit",
         "depth": 1,
-        "file_count": 22
+        "file_count": 23
       },
       {
         "path": "debloat",
@@ -276,6 +276,11 @@
       {
         "path": "RepairKit/18-Check-Kit.bat",
         "name": "18-Check-Kit.bat",
+        "extension": ".bat"
+      },
+      {
+        "path": "RepairKit/19-Guide-Me.bat",
+        "name": "19-Guide-Me.bat",
         "extension": ".bat"
       },
       {
@@ -541,6 +546,48 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "46ba50d7bd34a68dd74955f2d36f6fef94f0114c",
+      "type": "commit",
+      "title": "Add guided PC checks and clear recovery choices in RepairKit/README.md",
+      "timestamp": "2026-12-19T11:20:44-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/46ba50d7bd34a68dd74955f2d36f6fef94f0114c"
+    },
+    {
+      "id": "69082833e40a57b58ea400ae29c56c9475925075",
+      "type": "commit",
+      "title": "Add guided PC checks and clear recovery choices in README.md",
+      "timestamp": "2026-12-19T11:20:43-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/69082833e40a57b58ea400ae29c56c9475925075"
+    },
+    {
+      "id": "b9d03e864667bdf5557c82de4046c18f2d1de39b",
+      "type": "commit",
+      "title": "Add guided PC checks and clear recovery choices in START-HERE.bat",
+      "timestamp": "2026-12-19T11:20:42-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/b9d03e864667bdf5557c82de4046c18f2d1de39b"
+    },
+    {
+      "id": "9b311154f5a6d5176c89849f796615b9198e8ef2",
+      "type": "commit",
+      "title": "Add guided PC checks and clear recovery choices in RepairKit/18-Check-Kit.bat",
+      "timestamp": "2026-12-19T11:20:41-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/9b311154f5a6d5176c89849f796615b9198e8ef2"
+    },
+    {
+      "id": "e970efa493e0cf76121b7096c2c1cc8f55a75a2b",
+      "type": "commit",
+      "title": "Add guided PC checks and clear recovery choices in RepairKit/START-HERE.bat",
+      "timestamp": "2026-12-19T11:20:39-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/e970efa493e0cf76121b7096c2c1cc8f55a75a2b"
+    },
+    {
+      "id": "73609a946baa118fdbc450931633a6630cfb2466",
+      "type": "commit",
+      "title": "Add guided PC checks and clear recovery choices in RepairKit/19-Guide-Me.bat",
+      "timestamp": "2026-12-19T11:20:38-06:00",
+      "url": "https://github.com/kaibuzz0/windows-fix/commit/73609a946baa118fdbc450931633a6630cfb2466"
+    },
+    {
       "id": "0f1a6777f22f966e9837bfdf39e35443a4af42cf",
       "type": "commit",
       "title": "Integrate performance comparisons and kit validation in README.md",
@@ -567,48 +614,6 @@
       "title": "Integrate performance comparisons and kit validation in 17-Measure-Performance.bat",
       "timestamp": "2026-12-19T11:17:09-06:00",
       "url": "https://github.com/kaibuzz0/windows-fix/commit/6eb6ef9b7fe4a44082ab640b44c07f1fa751c718"
-    },
-    {
-      "id": "27f6f777a0e13414e449b44132ea9d504979275b",
-      "type": "commit",
-      "title": "Prioritize repair launcher and upgrade recovery guidance",
-      "timestamp": "2026-12-19T11:15:39-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/27f6f777a0e13414e449b44132ea9d504979275b"
-    },
-    {
-      "id": "1162e5eef5978261a0b3a355c64f41ba3452c99a",
-      "type": "commit",
-      "title": "Prioritize repair launcher and upgrade recovery guidance",
-      "timestamp": "2026-12-19T11:15:38-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/1162e5eef5978261a0b3a355c64f41ba3452c99a"
-    },
-    {
-      "id": "653d418f4fcf912c2454d3b7a74ba2c6a3c9bbc3",
-      "type": "commit",
-      "title": "Add Upgrade-and-Recovery.md for Windows upgrade and recovery",
-      "timestamp": "2026-12-19T11:15:30-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/653d418f4fcf912c2454d3b7a74ba2c6a3c9bbc3"
-    },
-    {
-      "id": "3916dd96bee6cd688e147d795d06021f2b874792",
-      "type": "commit",
-      "title": "Add START-HERE.bat for Windows upgrade and recovery",
-      "timestamp": "2026-12-19T11:15:29-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/3916dd96bee6cd688e147d795d06021f2b874792"
-    },
-    {
-      "id": "b39576e740a3131869a32ecebf6be2656577fd1f",
-      "type": "commit",
-      "title": "Add 16-Performance-Tools.bat for Windows upgrade and recovery",
-      "timestamp": "2026-12-19T11:15:28-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/b39576e740a3131869a32ecebf6be2656577fd1f"
-    },
-    {
-      "id": "668e0902bb0f600a40f10471c95086b0fd8a34d9",
-      "type": "commit",
-      "title": "Add 15-Quiet-Profile.bat for Windows upgrade and recovery",
-      "timestamp": "2026-12-19T11:15:26-06:00",
-      "url": "https://github.com/kaibuzz0/windows-fix/commit/668e0902bb0f600a40f10471c95086b0fd8a34d9"
     }
   ],
   "links": [
