@@ -20,9 +20,11 @@ echo D  * 13 Export Drivers
 echo E    14 Recovery Tools
 echo F    15 Quiet Profile
 echo G    16 Performance Tools
-choice.exe /C 123456789ABCDEFGX /N /M "Select a key or X to exit: "
-set "task="
+echo H    17 Measure and compare performance
+echo I    18 Check kit files and syntax
+choice.exe /C 123456789ABCDEFGHIX /N /M "Select a key or X to exit: "
 set "pick=%errorlevel%"
+set "task="
 if "%pick%"=="1" set "task=01-PC-Model.bat"
 if "%pick%"=="2" set "task=02-Check-Windows.bat"
 if "%pick%"=="3" set "task=03-Repair-Windows.bat"
@@ -39,6 +41,8 @@ if "%pick%"=="13" set "task=13-Export-Drivers.bat"
 if "%pick%"=="14" set "task=14-Recovery-Tools.bat"
 if "%pick%"=="15" set "task=15-Quiet-Profile.bat"
 if "%pick%"=="16" set "task=16-Performance-Tools.bat"
+if "%pick%"=="17" set "task=17-Measure-Performance.bat"
+if "%pick%"=="18" set "task=18-Check-Kit.bat"
 if not defined task exit /b 0
 set "kitfile=%~dp0%task%"
 if not exist "%kitfile%" (
