@@ -5,6 +5,8 @@ set "PATH=%SystemRoot%\System32;%SystemRoot%;%SystemRoot%\System32\WindowsPowerS
 echo WINDOWS FIX - choose one task. Reopen this menu for the next task.
 echo A star means administrator rights are required. Approve only trusted scripts.
 echo O    22 Battery, storage and cooling
+echo S    26 Boot history and comparison
+echo T    27 Startup suggestions
 echo R  * 25 Undo service change
 echo Q  * 24 Fix updates, Wi-Fi, sound, printing or Bluetooth
 echo P    23 Memory and test history
@@ -29,7 +31,7 @@ echo F    15 Quiet Profile
 echo G    16 Performance Tools
 echo H    17 Measure and compare performance
 echo I    18 Check kit files and syntax
-choice.exe /C 123456789ABCDEFGHIJKNOPQRX /N /M "Select a key or X to exit: "
+choice.exe /C 123456789ABCDEFGHIJKNOPQRSTX /N /M "Select a key or X to exit: "
 set "pick=%errorlevel%"
 set "task="
 if "%pick%"=="1" set "task=01-PC-Model.bat"
@@ -57,6 +59,8 @@ if "%pick%"=="22" set "task=22-Hardware.bat"
 if "%pick%"=="23" set "task=23-Memory.bat"
 if "%pick%"=="24" set "task=24-Service-Help.bat"
 if "%pick%"=="25" set "task=25-Undo-Service.bat"
+if "%pick%"=="26" set "task=26-Boot-History.bat"
+if "%pick%"=="27" set "task=27-Startup-Review.bat"
 if not defined task exit /b 0
 set "kitfile=%~dp0%task%"
 if not exist "%kitfile%" (
